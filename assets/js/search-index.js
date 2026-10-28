@@ -604,6 +604,198 @@ window.MM_SEARCH_INDEX = [
     keywords: "methodology testing criteria scoring benchy calibration review process"
   },
   {
+    title: "How We're Funded",
+    url: "guides/how-we-test.html#funding",
+    section: "Makers Manual · Methodology",
+    keywords: "funding affiliate links commission disclosure reader-supported revenue sponsored ads"
+  },
+  {
+    title: "HVAC, Explained: How Heating, Ventilation and Air Conditioning Actually Work, the Types, and the Makers",
+    url: "guides/hvac-explained.html",
+    section: "HVAC · Chapter 1",
+    keywords: "hvac explained heating ventilation air conditioning how ac works introduction start here refrigeration cycle types makers"
+  },
+  {
+    title: "Cold Is Not Made, Heat Is Moved: The Refrigeration Cycle",
+    url: "guides/hvac-explained.html#refrigeration-cycle",
+    section: "HVAC · In the guide",
+    keywords: "refrigeration cycle vapor compression evaporator condenser compressor expansion valve refrigerant how an air conditioner works heat pump"
+  },
+  {
+    title: "Sensible and Latent: Why Humidity Is Half the Job",
+    url: "guides/hvac-explained.html#latent",
+    section: "HVAC · In the guide",
+    keywords: "latent sensible humidity dew point dehumidification dry mode condensate drain clammy oversized"
+  },
+  {
+    title: "Heating: Furnaces, Boilers and Heat Pumps",
+    url: "guides/hvac-explained.html#heating",
+    section: "HVAC · In the guide",
+    keywords: "heating furnace boiler heat pump reversing valve hot and cold ac electric resistance winter"
+  },
+  {
+    title: "Ventilation and Fresh Air",
+    url: "guides/hvac-explained.html#ventilation",
+    section: "HVAC · In the guide",
+    keywords: "ventilation fresh air co2 carbon dioxide erv hrv ashrae 62 stuffy sealed room exhaust fan"
+  },
+  {
+    title: "Every HVAC System Type, by Scale",
+    url: "guides/hvac-explained.html#types",
+    section: "HVAC · In the guide",
+    keywords: "types window split mini-split multi-split cassette ductable packaged central ducted vrf vrv chiller evaporative cooler desert cooler"
+  },
+  {
+    title: "Refrigerants: R22, R410A, R32, R290",
+    url: "guides/hvac-explained.html#refrigerants",
+    section: "HVAC · In the guide",
+    keywords: "refrigerant r22 r410a r32 r290 propane r454b gwp global warming potential kigali ozone gas top up leak"
+  },
+  {
+    title: "EER, COP, SEER, ISEER and the Ton, Decoded",
+    url: "guides/hvac-explained.html#efficiency",
+    section: "HVAC · In the guide",
+    keywords: "eer cop seer seer2 iseer hspf ton of refrigeration 12000 btu 3.517 kw efficiency ratings explained"
+  },
+  {
+    title: "The HVAC Makers: Who Owns Whom",
+    url: "guides/hvac-explained.html#makers",
+    section: "HVAC · In the guide",
+    keywords: "makers manufacturers daikin carrier trane midea gree bosch hitachi mitsubishi electric heavy industries fujitsu o general panasonic lg samsung voltas blue star lloyd godrej amber pg electroplast"
+  },
+  {
+    title: "Glossary: HVAC Terms",
+    url: "guides/hvac-explained.html#glossary",
+    section: "HVAC · In the guide",
+    keywords: "glossary refrigerant evaporator condenser compressor line set heat pump inverter vrf erv gwp terms"
+  },
+  {
+    title: "Air Conditioners in India: Every Type, Every Maker, the Star Label Decoded — and the Right Tonnage for Your Room",
+    url: "guides/ac-india-guide.html",
+    section: "HVAC · Chapter 2",
+    keywords: "air conditioner india buying guide ac types makers brands star rating iseer tonnage inverter non-inverter which ac to buy"
+  },
+  {
+    title: "The Indian AC Market in One Page",
+    url: "guides/ac-india-guide.html#market",
+    section: "HVAC · In the guide",
+    keywords: "india ac market size units sales penetration gst cut 18 percent september 2025 pli made in india r32"
+  },
+  {
+    title: "Types of ACs Sold in India: Pros and Cons",
+    url: "guides/ac-india-guide.html#types",
+    section: "HVAC · In the guide",
+    keywords: "window ac split ac multi-split cassette tower floor standing ductable portable hot and cold pros cons which type"
+  },
+  {
+    title: "AC Brands in India: Owners, Shares and Tiers",
+    url: "guides/ac-india-guide.html#makers",
+    section: "HVAC · In the guide",
+    keywords: "ac brands india voltas lg daikin blue star samsung lloyd haier hitachi bosch panasonic carrier cruise godrej o general mitsubishi whirlpool market share who owns"
+  },
+  {
+    title: "The Tonnage Estimator",
+    url: "guides/ac-india-guide.html#estimator",
+    section: "HVAC · In the guide",
+    keywords: "tonnage calculator estimator how many tons ac size room square feet sq ft btu per square foot 1 ton 1.5 ton 2 ton room size chart heat load"
+  },
+  {
+    title: "ISEER and the BEE Star Label",
+    url: "guides/ac-india-guide.html#iseer",
+    section: "HVAC · In the guide",
+    keywords: "iseer bee star rating 5 star 3 star table 2026 2028 label energy efficiency ratio what does iseer mean 24 degree default"
+  },
+  {
+    title: "Inverter vs Non-Inverter AC",
+    url: "guides/ac-india-guide.html#inverter",
+    section: "HVAC · In the guide",
+    keywords: "inverter vs non inverter fixed speed ac electricity savings price difference payback kseb tariff kerala units per month pcb repair stabilizer"
+  },
+  {
+    title: "AC Features Worth Paying For — and Not",
+    url: "guides/ac-india-guide.html#features",
+    section: "HVAC · In the guide",
+    keywords: "features copper coil blue fin gold fin ocean black anti corrosion wifi convertible pm2.5 filter self clean heavy duty 52 degree stabilizer free"
+  },
+  {
+    title: "Buying an AC: Prices, Timing, Installation, Warranty",
+    url: "guides/ac-india-guide.html#buying",
+    section: "HVAC · In the guide",
+    keywords: "ac price india 2026 1 ton 1.5 ton 2 ton 3 star 5 star when to buy installation charges vacuum warranty compressor 10 year"
+  },
+  {
+    title: "Glossary: Indian AC Terms",
+    url: "guides/ac-india-guide.html#glossary",
+    section: "HVAC · In the guide",
+    keywords: "glossary ton rated capacity iseer eer bee pcb line set vacuum evacuation latent pull-down r32 r290 terms"
+  },
+  {
+    title: "Mitsubishi Air Conditioners in India: Two Companies, Every Model They Sell — and the Best Pick for 500 Square Feet in Thrissur",
+    url: "guides/mitsubishi-ac-india.html",
+    section: "HVAC · Chapter 3",
+    keywords: "mitsubishi ac india mitsubishi electric mitsubishi heavy industries models prices review best mitsubishi ac thrissur kerala 500 sq ft"
+  },
+  {
+    title: "Two Mitsubishis: Electric vs Heavy Industries",
+    url: "guides/mitsubishi-ac-india.html#two-mitsubishis",
+    section: "HVAC · In the guide",
+    keywords: "mitsubishi electric vs mitsubishi heavy industries difference same company msy srk dxk mr slim akabishi"
+  },
+  {
+    title: "Mitsubishi Electric India: Company, Warranty, Service",
+    url: "guides/mitsubishi-ac-india.html#mitsubishi-electric",
+    section: "HVAC · In the guide",
+    keywords: "mitsubishi electric india chennai factory warranty 10 year compressor kochi branch thrissur dealer service"
+  },
+  {
+    title: "Mitsubishi Electric 2026 Lineup: GZ, GR-T, JZ, AMZ, JR, HZ, Akabishi",
+    url: "guides/mitsubishi-ac-india.html#me-lineup",
+    section: "HVAC · In the guide",
+    keywords: "msy-gz13vf msy-gz18vf msy-gz22vf msy-gz26vf msy-gr18vft msy-jz18vf msy-rjz msy-amz msy-jr30vf msy-jr36vf msz-hz akabishi ray-he eay-ha eay-ua ms-agz price iseer mr slim"
+  },
+  {
+    title: "Mitsubishi Heavy Industries India: IAPL, Warranty Conditions, Kerala Dealers",
+    url: "guides/mitsubishi-ac-india.html#mhi",
+    section: "HVAC · In the guide",
+    keywords: "mitsubishi heavy industries india iapl warranty register 15 days extended compressor thrissur dealer windsway haryana factory"
+  },
+  {
+    title: "Mitsubishi Heavy Industries Lineup: YXS, YYM, Jetta YAMDA, CAPDA",
+    url: "guides/mitsubishi-ac-india.html#mhi-lineup",
+    section: "HVAC · In the guide",
+    keywords: "srk18yxs2-w6 srk13yxs srk13yym srk18yym srk24yym srk18yxp srk24yvs srk27yamda dxk27yamda srk18yamda srk25capda srk20cxs price iseer jetta"
+  },
+  {
+    title: "Thrissur's Weather, as an Air Conditioner Sees It",
+    url: "guides/mitsubishi-ac-india.html#thrissur-climate",
+    section: "HVAC · In the guide",
+    keywords: "thrissur climate weather temperature humidity monsoon rainfall kerala design condition dew point salt air corrosion"
+  },
+  {
+    title: "Sizing 500 Square Feet in Thrissur",
+    url: "guides/mitsubishi-ac-india.html#sizing-500",
+    section: "HVAC · In the guide",
+    keywords: "500 sq ft ac tonnage how many tons large room hall two units vs one 2 ton 2.5 ton heat load worked example"
+  },
+  {
+    title: "Our Picks: The Best Mitsubishi AC for a 500 sq ft Room",
+    url: "guides/mitsubishi-ac-india.html#pick",
+    section: "HVAC · In the guide",
+    keywords: "best mitsubishi ac recommendation msy-gz26vf 2.2 ton msy-gz18vf msy-gz13vf srk27yamda budget pick running cost kseb"
+  },
+  {
+    title: "Installing and Running an AC in Kerala",
+    url: "guides/mitsubishi-ac-india.html#kerala-notes",
+    section: "HVAC · In the guide",
+    keywords: "kerala installation outdoor unit placement line set drain mcb stabilizer dry mode 26 degrees ceiling fan service monsoon mold"
+  },
+  {
+    title: "Glossary: Mitsubishi and Sizing Terms",
+    url: "guides/mitsubishi-ac-india.html#glossary",
+    section: "HVAC · In the guide",
+    keywords: "glossary msy msz srk dxk akabishi jetta dual barrier blue fin pull-down throw latent terms"
+  },
+  {
     title: "3D Printers — Section Front",
     url: "sections/3d-printers.html",
     section: "Section",
@@ -632,5 +824,11 @@ window.MM_SEARCH_INDEX = [
     url: "sections/plastics.html",
     section: "Section",
     keywords: "plastics section all guides polymers materials recycling household"
+  },
+  {
+    title: "HVAC — Section Front",
+    url: "sections/hvac.html",
+    section: "Section",
+    keywords: "hvac section all guides air conditioning heating ventilation ac india mitsubishi"
   }
 ];

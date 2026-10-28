@@ -17,6 +17,10 @@ hero_credit: "Illustration: Makers Manual"
 
 ## Our picks at a glance {#picks}
 
+<p class="affiliate-note">The retailer links below are affiliate links — buying
+through one earns Makers Manual a small commission at no extra cost to you.
+It never affects which machines win: <a href="how-we-test.html#funding">how we're funded</a>.</p>
+
 <div class="our-pick">
   <p class="pick-label">Our pick · Best overall</p>
   <h3>Bambu Lab A1</h3>
@@ -25,6 +29,7 @@ hero_credit: "Illustration: Makers Manual"
   first layers with zero manual tuning, and the multi-color upgrade path means
   it grows with you. <em>(Placeholder copy — verify specs and pricing before
   publishing.)</em></p>
+  <p>{% include buy.html q="Bambu Lab A1 3D printer" %}</p>
 </div>
 
 <div class="our-pick">
@@ -33,6 +38,7 @@ hero_credit: "Illustration: Makers Manual"
   <p class="pick-price">Around $199 · FDM</p>
   <p>The cheapest machine we'd actually recommend. You give up speed and some
   polish, but print quality after auto-leveling is far beyond its price.</p>
+  <p>{% include buy.html q="Creality Ender-3 V3 SE 3D printer" %}</p>
 </div>
 
 <div class="our-pick">
@@ -42,6 +48,7 @@ hero_credit: "Illustration: Makers Manual"
   <p>For miniatures, jewelry masters and anything with sub-millimeter detail,
   this resin printer beat every FDM machine we tested — at the cost of messier
   post-processing.</p>
+  <p>{% include buy.html q="Elegoo Mars 5 Ultra resin printer" %}</p>
 </div>
 
 ## How we chose {#how-we-chose}

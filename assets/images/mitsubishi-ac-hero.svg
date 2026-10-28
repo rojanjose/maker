@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Illustration of two split air conditioner outdoor units side by side under a rain cloud and a sun, with a coconut palm and a wall-mounted indoor unit above">
+  <rect width="1200" height="675" fill="#efe9df"/>
+  <g stroke="#1a1a1a" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- sun, top left -->
+    <circle cx="170" cy="130" r="52" fill="#a94418"/>
+    <g stroke-width="5">
+      <line x1="170" y1="40" x2="170" y2="60"/>
+      <line x1="170" y1="200" x2="170" y2="220"/>
+      <line x1="80" y1="130" x2="100" y2="130"/>
+      <line x1="240" y1="130" x2="260" y2="130"/>
+      <line x1="106" y1="66" x2="120" y2="80"/>
+      <line x1="220" y1="180" x2="234" y2="194"/>
+      <line x1="106" y1="194" x2="120" y2="180"/>
+      <line x1="220" y1="80" x2="234" y2="66"/>
+    </g>
+    <!-- monsoon cloud with rain, top right -->
+    <path d="M880 170 Q850 170 850 140 Q850 105 890 105 Q900 70 945 70 Q990 70 1000 105 Q1040 100 1050 135 Q1060 170 1020 170 Z" fill="#c9dbe4"/>
+    <g stroke-width="4" stroke="#326891">
+      <line x1="880" y1="195" x2="868" y2="230"/>
+      <line x1="920" y1="195" x2="908" y2="230"/>
+      <line x1="960" y1="195" x2="948" y2="230"/>
+      <line x1="1000" y1="195" x2="988" y2="230"/>
+      <line x1="1040" y1="195" x2="1028" y2="230"/>
+    </g>
+    <!-- coconut palm, right -->
+    <path d="M1090 620 Q1100 480 1080 330"/>
+    <path d="M1080 330 Q1020 300 960 330"/>
+    <path d="M1080 330 Q1140 290 1180 340"/>
+    <path d="M1080 330 Q1040 260 1000 250"/>
+    <path d="M1080 330 Q1120 260 1150 265"/>
+    <path d="M1080 330 Q1080 270 1060 240"/>
+    <circle cx="1075" cy="340" r="8" fill="#a94418" stroke-width="3"/>
+    <circle cx="1092" cy="346" r="8" fill="#a94418" stroke-width="3"/>
+    <!-- indoor unit on wall, upper middle -->
+    <rect x="390" y="150" width="420" height="130" rx="26" fill="#ffffff"/>
+    <line x1="430" y1="242" x2="770" y2="242" stroke-width="4"/>
+    <rect x="690" y="180" width="76" height="22" rx="6" fill="#c9dbe4" stroke-width="4"/>
+    <circle cx="438" cy="192" r="9" fill="#a94418" stroke-width="4"/>
+    <!-- two outdoor units on the ground, pads -->
+    <rect x="220" y="400" width="300" height="200" rx="18" fill="#ffffff"/>
+    <circle cx="320" cy="500" r="64" fill="#efe9df"/>
+    <circle cx="320" cy="500" r="13" fill="#a94418" stroke-width="4"/>
+    <g stroke-width="4">
+      <path d="M320 500 Q305 465 330 445 Q350 460 335 492 Z" fill="#c9dbe4"/>
+      <path d="M320 500 Q356 510 358 540 Q333 552 323 517 Z" fill="#c9dbe4"/>
+      <path d="M320 500 Q288 525 264 506 Q275 482 310 490 Z" fill="#c9dbe4"/>
+      <line x1="420" y1="430" x2="490" y2="430"/>
+      <line x1="420" y1="460" x2="490" y2="460"/>
+      <line x1="420" y1="490" x2="490" y2="490"/>
+      <line x1="420" y1="520" x2="490" y2="520"/>
+      <line x1="420" y1="550" x2="490" y2="550"/>
+    </g>
+    <rect x="580" y="400" width="300" height="200" rx="18" fill="#ffffff"/>
+    <circle cx="680" cy="500" r="64" fill="#efe9df"/>
+    <circle cx="680" cy="500" r="13" fill="#a94418" stroke-width="4"/>
+    <g stroke-width="4">
+      <path d="M680 500 Q665 465 690 445 Q710 460 695 492 Z" fill="#c9dbe4"/>
+      <path d="M680 500 Q716 510 718 540 Q693 552 683 517 Z" fill="#c9dbe4"/>
+      <path d="M680 500 Q648 525 624 506 Q635 482 670 490 Z" fill="#c9dbe4"/>
+      <line x1="780" y1="430" x2="850" y2="430"/>
+      <line x1="780" y1="460" x2="850" y2="460"/>
+      <line x1="780" y1="490" x2="850" y2="490"/>
+      <line x1="780" y1="520" x2="850" y2="520"/>
+      <line x1="780" y1="550" x2="850" y2="550"/>
+    </g>
+    <!-- line set from indoor unit down to the units -->
+    <path d="M780 280 L780 340 Q780 370 750 370 L400 370 Q370 370 370 400"/>
+    <!-- ground -->
+    <line x1="80" y1="620" x2="1140" y2="620"/>
+  </g>
+</svg>

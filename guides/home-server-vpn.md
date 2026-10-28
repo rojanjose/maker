@@ -25,6 +25,13 @@ street price around $340 — but any recent mini PC from the same shelf
 (Beelink, Minisforum, a used Lenovo Tiny) builds the same server. What
 matters is the shape of the spec sheet, not the badge:
 
+<p class="affiliate-note">The retailer link below is an affiliate link —
+buying through it earns Makers Manual a small commission at no extra cost
+to you (<a href="how-we-test.html#funding">how we're funded</a>). Any mini
+PC matching the table works just as well.</p>
+
+<p>{% include buy.html q="GMKtec G11 mini PC" %}</p>
+
 <div class="table-scroll">
   <table class="compare">
     <thead>

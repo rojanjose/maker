@@ -579,9 +579,132 @@ table.compare .pick-row { background: #fbf3ec; }
   .story-list .story { grid-template-columns: 1fr; }
   .story-list .story img { order: -1; }
   .topbar-date { display: none; }
-  .article-layout { grid-template-columns: 1fr; }
+  .article-layout { grid-template-columns: minmax(0, 1fr); }
   .article-layout .toc { position: static; }
   .masthead-meta { grid-template-columns: 1fr; justify-items: center; row-gap: 0.6rem; }
   .masthead-meta .search { justify-self: center; width: 100%; max-width: 20rem; }
   .search input { width: 100%; }
+}
+
+/* ---------- Affiliate ---------- */
+
+a.buy-link,
+.article .buy-link {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  padding: 0.4rem 0.8rem;
+  margin-top: 0.35rem;
+  text-decoration: none;
+  background: none;
+}
+
+a.buy-link:hover,
+.article .buy-link:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+.article .affiliate-note {
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  border-top: 1px dotted var(--rule-dark);
+  border-bottom: 1px dotted var(--rule-dark);
+  padding: 0.45rem 0;
+  margin: 0.75rem 0 1.1rem;
+}
+
+.footer .disclosure {
+  flex-basis: 100%;
+  font-size: 0.7rem;
+  color: var(--ink-soft);
+}
+
+/* ---------- Estimator widget (HVAC · tonnage estimator) ---------- */
+
+.estimator {
+  border: 1px solid var(--rule-dark);
+  border-top: 4px solid var(--accent);
+  padding: 1rem 1.25rem 1.1rem;
+  margin: 1rem 0 1.4rem;
+  font-family: var(--sans);
+}
+
+.estimator .est-label {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.6rem;
+}
+
+.estimator .est-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 0.55rem 1.25rem;
+}
+
+.estimator label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  font-size: 0.85rem;
+  color: var(--ink);
+}
+
+.estimator label span.hint { font-size: 0.74rem; color: var(--ink-soft); }
+
+.estimator input,
+.estimator select {
+  font-family: var(--sans);
+  font-size: 0.92rem;
+  padding: 0.35rem 0.5rem;
+  border: 1px solid var(--rule-dark);
+  background: var(--paper);
+  color: var(--ink);
+  border-radius: 0;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.estimator input:focus,
+.estimator select:focus { outline: 2px solid var(--link); }
+
+.estimator .est-inline { display: flex; gap: 0.5rem; }
+.estimator .est-inline input { flex: 1 1 auto; min-width: 0; }
+.estimator .est-inline select { flex: 0 0 6.5rem; }
+
+.estimator .est-result {
+  margin-top: 1rem;
+  padding: 0.85rem 1rem;
+  background: var(--paper-tint);
+  border-left: 4px solid var(--link);
+}
+
+.estimator .est-result .est-big {
+  font-family: var(--serif);
+  font-size: 1.6rem;
+  line-height: 1.15;
+  font-weight: 700;
+}
+
+.estimator .est-result .est-big small { font-size: 0.95rem; font-weight: 400; color: var(--ink-soft); }
+
+.estimator .est-result .est-line { font-size: 0.85rem; margin-top: 0.35rem; color: var(--ink); }
+.estimator .est-result .est-line strong { font-weight: 700; }
+.estimator .est-result .est-breakdown { font-size: 0.78rem; color: var(--ink-soft); margin-top: 0.5rem; line-height: 1.5; }
+.estimator .est-note { font-size: 0.74rem; color: var(--ink-soft); margin-top: 0.7rem; line-height: 1.5; }
+.estimator noscript p { font-size: 0.85rem; color: var(--ink-soft); }
+
+@media (max-width: 47rem) {
+  .estimator .est-grid { grid-template-columns: minmax(0, 1fr); }
 }

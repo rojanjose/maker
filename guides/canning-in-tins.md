@@ -101,6 +101,12 @@ buy-once tools. Expect a few hundred dollars, which is why this chapter
 sits at the advanced end of the section: the sealer only pays for itself
 in volume.
 
+<p class="affiliate-note">The retailer link below is an affiliate link —
+buying through it earns Makers Manual a small commission at no extra cost
+to you (<a href="how-we-test.html#funding">how we're funded</a>).</p>
+
+<p>{% include buy.html q="hand crank can sealer seamer" text="Shop can sealers on Amazon" %}</p>
+
 Cans and their lids come together, sized in the old packer designations.
 For home fish canning the traditional sizes are the **half-pound flat**
 and the **one-pound tall** — short cylinders sized so a salmon steak packs

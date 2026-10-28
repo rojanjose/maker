@@ -32,3 +32,18 @@ Guides are dated, and they don't rot. When the market moves — a new machine, a
 price drop, a discontinued pick — we retest and bump the **Updated** date. If
 a guide's date looks stale, treat its picks with suspicion; that's the
 standard we hold ourselves to.
+
+## How we're funded {#funding}
+
+Makers Manual is reader-supported. Some links to retailers are **affiliate
+links**: if you buy through one, the retailer pays us a small commission,
+and the price you pay doesn't change. Guides with affiliate links say so at
+the top, and the links themselves are marked for search engines as
+sponsored.
+
+The wall between that revenue and our recommendations is the methodology
+above: the test plan is fixed before we unbox anything, the scores are the
+scores, and a product's commission never enters the rubric. We don't take
+payment for placement, we don't run sponsored reviews, and when a pick
+changes it's because the retest said so. If we ever add other revenue —
+display ads, sponsorships — this page is where we'll disclose how it works.

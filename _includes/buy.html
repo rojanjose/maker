@@ -1,0 +1,17 @@
+{%- comment -%}
+  Affiliate buy link. Usage: {% include buy.html q="Bambu Lab A1 3D printer" %}
+  Optional: text="…" to override the link label.
+  Optional: store="in" for Amazon India (amazon.in, tagged with
+  site.amazon_tag_in); default is Amazon US (amazon.com, site.amazon_tag).
+  Renders an Amazon search link carrying the store's tag when set; a plain
+  untagged search link otherwise. rel="sponsored" per Google's guidance.
+{%- endcomment -%}
+{%- assign buy_q = include.q -%}
+{%- if include.store == "in" -%}
+  {%- assign buy_host = "www.amazon.in" -%}
+  {%- assign buy_tag = site.amazon_tag_in -%}
+{%- else -%}
+  {%- assign buy_host = "www.amazon.com" -%}
+  {%- assign buy_tag = site.amazon_tag -%}
+{%- endif -%}
+<a class="buy-link" href="https://{{ buy_host }}/s?k={{ buy_q | url_encode }}{% if buy_tag and buy_tag != "" %}&tag={{ buy_tag }}{% endif %}" rel="sponsored nofollow noopener" target="_blank">{{ include.text | default: "See price on Amazon" }}</a>

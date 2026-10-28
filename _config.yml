@@ -1,8 +1,16 @@
 title: Makers Manual
 tagline: Field-tested picks for people who build things
-description: Editorial buying guides for DIY enthusiasts — 3D printers, printed tee shirts, home canning, home IT, plastics and more to come.
+description: Editorial buying guides for DIY enthusiasts — 3D printers, printed tee shirts, home canning, home IT, plastics, HVAC and more to come.
 url: "https://rojan.dev"
 baseurl: "/maker"
+
+# Affiliate settings. Set amazon_tag to your Amazon Associates tracking ID
+# (looks like "makersmanual-20") once your account is approved. While it's
+# empty, buy links render as plain untagged Amazon searches.
+amazon_tag: ""
+# Amazon Associates India is a separate program with its own tracking ID.
+# Guides that link to amazon.in (store="in" in the buy include) use this tag.
+amazon_tag_in: ""
 
 exclude:
   - cloudflare/
