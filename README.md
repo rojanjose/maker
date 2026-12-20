@@ -62,8 +62,8 @@ hero_credit: "Photo: Makers Manual"
 
 Body prose in Markdown. Pin heading anchors with {#id} so links stay stable.
 
-Raw HTML blocks work anywhere markdown falls short — "Our Pick" callouts,
-the comparison table and video embeds are HTML snippets (copy them from
+Raw HTML blocks work anywhere markdown falls short — "Our Pick" callouts
+and the comparison table are HTML snippets (copy them from
 guides/3d-printers.md).
 ```
 

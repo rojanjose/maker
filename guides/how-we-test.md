@@ -8,10 +8,10 @@ subhead: "Every recommendation in Makers Manual is earned the same way: identica
 author: rojan.dev
 published: 2026-07-12
 toc: false
-hero: /assets/images/how-we-test.svg
-hero_alt: Illustration of calipers measuring a 3D-printed test model
-hero_caption: Placeholder illustration.
-hero_credit: "Illustration: Makers Manual"
+hero: /assets/images/3dp-benchy-comparison.jpg
+hero_alt: Three 3DBenchy tugboat test prints side by side, two black and one blue, each made on a different printer
+hero_caption: "One model, three printers: the 3DBenchy tugboat exists to make differences in print quality visible at a glance."
+hero_credit: 'Photo: <a href="https://commons.wikimedia.org/wiki/File:-3DBenchy_3D-print_and_image_by_Jakub_Papaj_lemonde3d.com_(20415444440).jpg">Jakub Papaj / 3DBenchy</a> / Wikimedia Commons (CC BY 2.0, cropped)'
 ---
 
 ## The gauntlet {#gauntlet}

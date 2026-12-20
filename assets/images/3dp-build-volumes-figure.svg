@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 240 1200 400" role="img" aria-label="Diagram comparing four 3D printer build-volume sizes drawn to scale beside a standard filament spool: 180, 256, about 330 and 340 millimeters">
+  <rect y="240" width="1200" height="400" fill="#efe9df"/>
+  <!-- scale: 0.72 px per mm. Ground line at y = 560. -->
+  <g stroke="#1a1a1a" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- reference: 1 kg filament spool, 200 mm across = 144 px -->
+    <circle cx="117" cy="488" r="72" fill="#ffffff"/>
+    <circle cx="117" cy="488" r="58" fill="#a94418"/>
+    <circle cx="117" cy="488" r="24" fill="#ffffff"/>
+    <circle cx="117" cy="488" r="8" fill="#efe9df" stroke-width="4"/>
+
+    <!-- 180 x 180 mm = 130 px -->
+    <rect x="229" y="430" width="130" height="130" fill="#ffffff"/>
+    <!-- 256 x 256 mm = 184 px -->
+    <rect x="399" y="376" width="184" height="184" fill="#dce8f2"/>
+    <!-- 330 x 325 mm = 238 x 234 px -->
+    <rect x="623" y="326" width="238" height="234" fill="#c9dbe4"/>
+    <!-- 340 x 340 mm = 245 px -->
+    <rect x="901" y="315" width="245" height="245" fill="#e8c9a8"/>
+
+    <!-- the smallest volume repeated as a dashed ghost inside each larger one, for comparison -->
+    <g stroke-width="3" stroke-dasharray="3 9">
+      <rect x="399" y="430" width="130" height="130"/>
+      <rect x="623" y="430" width="130" height="130"/>
+      <rect x="623" y="376" width="184" height="184"/>
+      <rect x="901" y="430" width="130" height="130"/>
+      <rect x="901" y="376" width="184" height="184"/>
+    </g>
+
+    <line x1="30" y1="560" x2="1170" y2="560"/>
+  </g>
+</svg>

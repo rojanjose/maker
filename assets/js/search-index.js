@@ -19,7 +19,13 @@ window.MM_SEARCH_INDEX = [
     title: "FDM: The Workhorse",
     url: "guides/what-is-3d-printing.html#fdm",
     section: "3D Printers · In the explainer",
-    keywords: "fdm fff filament pla petg abs corexy bedslinger bambu prusa creality voron"
+    keywords: "fdm fff filament pla petg abs corexy bedslinger enclosed bambu prusa creality elegoo centauri voron"
+  },
+  {
+    title: "More Than One Color: Spool Switchers, Twin Nozzles and Tool Changers",
+    url: "guides/what-is-3d-printing.html#multicolor",
+    section: "3D Printers · In the explainer",
+    keywords: "multi-color multicolor multi-material ams mmu mmu3 cfs spool switcher purge waste poop purge tower dual nozzle twin nozzle idex tool changer toolchanger hot end swap vortek swaptek indx snapmaker u1 prusa xl combo"
   },
   {
     title: "Resin: The Detail Machine",
@@ -31,7 +37,7 @@ window.MM_SEARCH_INDEX = [
     title: "The Industrial Tier: SLS, Metal and Beyond",
     url: "guides/what-is-3d-printing.html#industrial",
     section: "3D Printers · In the explainer",
-    keywords: "sls mjf metal dmls lpbf powder nylon print services formlabs fuse sinterit markforged"
+    keywords: "sls mjf metal dmls lpbf powder nylon print services formlabs fuse sinterit markforged binder jetting directed energy deposition sheet lamination material jetting polyjet"
   },
   {
     title: "Which Technology for Which Job",
@@ -43,7 +49,79 @@ window.MM_SEARCH_INDEX = [
     title: "Glossary: Terms You'll Hear",
     url: "guides/what-is-3d-printing.html#glossary",
     section: "3D Printers · In the explainer",
-    keywords: "glossary terms build volume layer height slicer supports infill benchy ams"
+    keywords: "glossary terms build volume layer height slicer supports infill benchy ams combo purge tool changer enclosure"
+  },
+  {
+    title: "3D Printing Materials, Explained: From PLA to PPS",
+    url: "guides/3d-printing-materials.html",
+    section: "3D Printers · Chapter 2",
+    keywords: "materials filament filaments plastics print materials strong materials engineering materials spool pla petg tpu abs asa nylon pc pps carbon fiber guide explainer"
+  },
+  {
+    title: "The Everyday Three: PLA, PETG and TPU",
+    url: "guides/3d-printing-materials.html#everyday",
+    section: "3D Printers · In the materials guide",
+    keywords: "pla polylactic acid petg tpu flexible rubber shore 95a 85a beginner filament stringing brittle pla+ silk matte"
+  },
+  {
+    title: "The Strong Materials: ABS, ASA, Nylon and PC",
+    url: "guides/3d-printing-materials.html#engineering",
+    section: "3D Printers · In the materials guide",
+    keywords: "abs asa nylon polyamide pa pa6 pa12 pc polycarbonate engineering strong materials warping enclosure uv outdoor acetone gears"
+  },
+  {
+    title: "PPS and the High-Temperature Tier",
+    url: "guides/3d-printing-materials.html#pps",
+    section: "3D Printers · In the materials guide",
+    keywords: "pps polyphenylene sulfide pps-cf ppa peek pei ultem high temperature flame retardant chemical resistance annealing heated chamber no pps"
+  },
+  {
+    title: "Carbon- and Glass-Fiber Blends",
+    url: "guides/3d-printing-materials.html#fiber",
+    section: "3D Printers · In the materials guide",
+    keywords: "carbon fiber carbon-fiber cf gf glass fiber blends pla-cf petg-cf pa-cf pa6-cf paht-cf nylon-cf abrasive hardened steel nozzle stiff"
+  },
+  {
+    title: "What the Printer Needs: Decoding the Materials Row",
+    url: "guides/3d-printing-materials.html#printer-needs",
+    section: "3D Printers · In the materials guide",
+    keywords: "spec sheet materials row supported materials nozzle temperature hot end 300 320 350 enclosure heated chamber hardened nozzle compatibility no pps"
+  },
+  {
+    title: "Comparison Table: Every Material, Side by Side",
+    url: "guides/3d-printing-materials.html#comparison",
+    section: "3D Printers · In the materials guide",
+    keywords: "material comparison table nozzle temperature bed temperature enclosure heat resistance heat deflection settings price cost per kg spool filament prices"
+  },
+  {
+    title: "Dry Filament Is Half the Battle",
+    url: "guides/3d-printing-materials.html#drying",
+    section: "3D Printers · In the materials guide",
+    keywords: "drying dry filament moisture wet hygroscopic dryer dry box desiccant popping hissing stringing storage"
+  },
+  {
+    title: "Fumes, Dust and Safe Handling",
+    url: "guides/3d-printing-materials.html#safety",
+    section: "3D Printers · In the materials guide",
+    keywords: "fumes emissions ultrafine particles voc styrene caprolactam ventilation filter safety food safe"
+  },
+  {
+    title: "Resin and Powder: Beyond Filament",
+    url: "guides/3d-printing-materials.html#resin-powder",
+    section: "3D Printers · In the materials guide",
+    keywords: "resin types standard tough abs-like flexible water washable castable dental powder sls mjf pa12 pa11 gloves"
+  },
+  {
+    title: "Which Material for Which Job",
+    url: "guides/3d-printing-materials.html#choosing",
+    section: "3D Printers · In the materials guide",
+    keywords: "choose material which filament decide outdoor heat car flexible gears stiff recommendation"
+  },
+  {
+    title: "Glossary: Material Terms",
+    url: "guides/3d-printing-materials.html#glossary",
+    section: "3D Printers · In the materials guide",
+    keywords: "glossary glass transition tg heat deflection hdt hygroscopic warping layer adhesion creep annealing shore hardness pva bvoh hf ht"
   },
   {
     title: "The Best 3D Printers for Makers",
@@ -64,6 +142,12 @@ window.MM_SEARCH_INDEX = [
     keywords: "fdm filament fused deposition pla petg abs extruder"
   },
   {
+    title: "Bambu Lab's Range, Decoded",
+    url: "guides/3d-printers.html#bambu-range",
+    section: "3D Printers · In the guide",
+    keywords: "bambu lab a1 mini a1 a2l p2s p3c x2d h2s h2d h2c h3c combo ams ams lite ams 2 pro ams ht ams 3p ams 3h build volume heated chamber nozzle temperature which bambu to buy compare models pps"
+  },
+  {
     title: "Resin Printers",
     url: "guides/3d-printers.html#resin",
     section: "3D Printers · In the guide",
@@ -74,12 +158,6 @@ window.MM_SEARCH_INDEX = [
     url: "guides/3d-printers.html#comparison",
     section: "3D Printers · In the guide",
     keywords: "comparison table specs build volume price"
-  },
-  {
-    title: "Watch: First Layer to Finished Print",
-    url: "guides/3d-printers.html#video",
-    section: "3D Printers · Video",
-    keywords: "video watch demo print timelapse"
   },
   {
     title: "T-Shirt Fabrics, Explained: How to Choose a Blank Worth Printing On",

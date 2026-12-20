@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Diagram of three ways to print in more than one color: four spools feeding one nozzle with a pile of purged plastic, two spools feeding two nozzles, and a rack of parked tool heads with one in use">
+  <rect width="1200" height="675" fill="#efe9df"/>
+  <!-- three panels -->
+  <g fill="#ffffff" stroke="#1a1a1a" stroke-width="4">
+    <rect x="40" y="60" width="360" height="555" rx="10"/>
+    <rect x="420" y="60" width="360" height="555" rx="10"/>
+    <rect x="800" y="60" width="360" height="555" rx="10"/>
+  </g>
+
+  <g stroke="#1a1a1a" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- PANEL 1: spool switcher, one nozzle -->
+    <rect x="80" y="95" width="280" height="110" rx="10" fill="#dce8f2"/>
+    <circle cx="122" cy="150" r="28" fill="#a94418"/><circle cx="122" cy="150" r="9" fill="#ffffff" stroke-width="4"/>
+    <circle cx="188" cy="150" r="28" fill="#326891"/><circle cx="188" cy="150" r="9" fill="#ffffff" stroke-width="4"/>
+    <circle cx="254" cy="150" r="28" fill="#e8c9a8"/><circle cx="254" cy="150" r="9" fill="#ffffff" stroke-width="4"/>
+    <circle cx="320" cy="150" r="28" fill="#b7a6d6"/><circle cx="320" cy="150" r="9" fill="#ffffff" stroke-width="4"/>
+    <!-- four paths merging into one tube -->
+    <g stroke-width="4">
+      <path d="M122 205 C122 250 200 250 220 280"/>
+      <path d="M188 205 C188 240 210 250 220 280"/>
+      <path d="M254 205 C254 240 230 250 220 280"/>
+      <path d="M320 205 C320 250 240 250 220 280"/>
+    </g>
+    <path d="M220 280 V332"/>
+    <!-- print head -->
+    <rect x="178" y="332" width="84" height="62" rx="6" fill="#ffffff"/>
+    <rect x="205" y="350" width="30" height="20" fill="#a94418" stroke-width="4"/>
+    <path d="M206 394 L234 394 L220 418 Z" fill="#1a1a1a"/>
+    <!-- printed part in four colours -->
+    <g stroke-width="4">
+      <rect x="120" y="510" width="130" height="30" fill="#a94418"/>
+      <rect x="120" y="480" width="130" height="30" fill="#326891"/>
+      <rect x="120" y="450" width="130" height="30" fill="#e8c9a8"/>
+      <rect x="120" y="420" width="130" height="30" fill="#b7a6d6"/>
+    </g>
+    <!-- purge pile -->
+    <g stroke-width="4">
+      <circle cx="300" cy="526" r="14" fill="#326891"/>
+      <circle cx="328" cy="526" r="14" fill="#a94418"/>
+      <circle cx="356" cy="526" r="14" fill="#b7a6d6"/>
+      <circle cx="314" cy="502" r="14" fill="#e8c9a8"/>
+      <circle cx="342" cy="502" r="14" fill="#326891"/>
+      <circle cx="328" cy="478" r="14" fill="#a94418"/>
+    </g>
+    <line x1="70" y1="540" x2="370" y2="540"/>
+
+    <!-- PANEL 2: two nozzles -->
+    <circle cx="520" cy="150" r="36" fill="#a94418"/><circle cx="520" cy="150" r="11" fill="#ffffff" stroke-width="4"/>
+    <circle cx="680" cy="150" r="36" fill="#326891"/><circle cx="680" cy="150" r="11" fill="#ffffff" stroke-width="4"/>
+    <path d="M520 186 C520 260 572 270 572 332"/>
+    <path d="M680 186 C680 260 628 270 628 332"/>
+    <rect x="538" y="332" width="124" height="62" rx="6" fill="#ffffff"/>
+    <rect x="557" y="350" width="30" height="20" fill="#a94418" stroke-width="4"/>
+    <rect x="613" y="350" width="30" height="20" fill="#326891" stroke-width="4"/>
+    <path d="M558 394 L586 394 L572 418 Z" fill="#1a1a1a"/>
+    <path d="M614 394 L642 394 L628 418 Z" fill="#1a1a1a"/>
+    <!-- part with overhang (rust) on support (blue) -->
+    <g stroke-width="4">
+      <rect x="640" y="462" width="70" height="78" fill="#326891"/>
+      <path d="M500 540 V432 H710 V462 H580 V540 Z" fill="#a94418"/>
+    </g>
+    <line x1="450" y1="540" x2="750" y2="540"/>
+
+    <!-- PANEL 3: tool changer -->
+    <rect x="830" y="95" width="300" height="24" rx="6" fill="#c9c4bb"/>
+    <!-- parked heads: slots at x=845, 918, 1064; empty slot at 991 -->
+    <g>
+      <rect x="845" y="119" width="54" height="56" rx="5" fill="#ffffff"/><rect x="860" y="133" width="24" height="16" fill="#326891" stroke-width="4"/><path d="M862 175 L882 175 L872 192 Z" fill="#1a1a1a"/>
+      <rect x="918" y="119" width="54" height="56" rx="5" fill="#ffffff"/><rect x="933" y="133" width="24" height="16" fill="#e8c9a8" stroke-width="4"/><path d="M935 175 L955 175 L945 192 Z" fill="#1a1a1a"/>
+      <rect x="991" y="119" width="54" height="56" rx="5" stroke-dasharray="4 12" stroke-width="4"/>
+      <rect x="1064" y="119" width="54" height="56" rx="5" fill="#ffffff"/><rect x="1079" y="133" width="24" height="16" fill="#b7a6d6" stroke-width="4"/><path d="M1081 175 L1101 175 L1091 192 Z" fill="#1a1a1a"/>
+    </g>
+    <!-- arrow from empty slot down to the head in use -->
+    <path d="M1018 196 V300" stroke-width="4" stroke-dasharray="2 12"/>
+    <path d="M1004 296 L1032 296 L1018 320 Z" fill="#1a1a1a" stroke="none"/>
+    <!-- head in use -->
+    <rect x="976" y="332" width="84" height="62" rx="6" fill="#ffffff"/>
+    <rect x="1003" y="350" width="30" height="20" fill="#a94418" stroke-width="4"/>
+    <path d="M1004 394 L1032 394 L1018 418 Z" fill="#1a1a1a"/>
+    <!-- printed part, no purge pile -->
+    <g stroke-width="4">
+      <rect x="915" y="510" width="130" height="30" fill="#a94418"/>
+      <rect x="915" y="480" width="130" height="30" fill="#326891"/>
+      <rect x="915" y="450" width="130" height="30" fill="#e8c9a8"/>
+      <rect x="915" y="420" width="130" height="30" fill="#b7a6d6"/>
+    </g>
+    <line x1="830" y1="540" x2="1130" y2="540"/>
+  </g>
+</svg>

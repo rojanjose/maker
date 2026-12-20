@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Illustration of seven spools of 3D printer filament in different colors, stacked in a pyramid">
+  <rect width="1200" height="675" fill="#f2ece4"/>
+  <g stroke="#1a1a1a" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- bottom row -->
+    <g>
+      <circle cx="210" cy="440" r="120" fill="#ffffff"/>
+      <circle cx="210" cy="440" r="100" fill="#c9dbe4"/>
+      <circle cx="210" cy="440" r="74" stroke-width="4"/>
+      <circle cx="210" cy="440" r="46" fill="#ffffff"/>
+      <circle cx="210" cy="440" r="15" fill="#f2ece4"/>
+    </g>
+    <g>
+      <circle cx="470" cy="440" r="120" fill="#ffffff"/>
+      <circle cx="470" cy="440" r="100" fill="#a94418"/>
+      <circle cx="470" cy="440" r="74" stroke-width="4"/>
+      <circle cx="470" cy="440" r="46" fill="#ffffff"/>
+      <circle cx="470" cy="440" r="15" fill="#f2ece4"/>
+    </g>
+    <g>
+      <circle cx="730" cy="440" r="120" fill="#ffffff"/>
+      <circle cx="730" cy="440" r="100" fill="#1a1a1a"/>
+      <circle cx="730" cy="440" r="74" stroke="#c9c4bb" stroke-width="4"/>
+      <circle cx="730" cy="440" r="46" fill="#ffffff"/>
+      <circle cx="730" cy="440" r="15" fill="#f2ece4"/>
+    </g>
+    <g>
+      <circle cx="990" cy="440" r="120" fill="#ffffff"/>
+      <circle cx="990" cy="440" r="100" fill="#e8c9a8"/>
+      <circle cx="990" cy="440" r="74" stroke-width="4"/>
+      <circle cx="990" cy="440" r="46" fill="#ffffff"/>
+      <circle cx="990" cy="440" r="15" fill="#f2ece4"/>
+    </g>
+    <!-- top row, resting in the gaps -->
+    <g>
+      <circle cx="340" cy="238" r="120" fill="#ffffff"/>
+      <circle cx="340" cy="238" r="100" fill="#b7a6d6"/>
+      <circle cx="340" cy="238" r="74" stroke-width="4"/>
+      <circle cx="340" cy="238" r="46" fill="#ffffff"/>
+      <circle cx="340" cy="238" r="15" fill="#f2ece4"/>
+    </g>
+    <g>
+      <circle cx="600" cy="238" r="120" fill="#ffffff"/>
+      <circle cx="600" cy="238" r="100" fill="#dfe7df"/>
+      <circle cx="600" cy="238" r="74" stroke-width="4"/>
+      <circle cx="600" cy="238" r="46" fill="#ffffff"/>
+      <circle cx="600" cy="238" r="15" fill="#f2ece4"/>
+    </g>
+    <g>
+      <circle cx="860" cy="238" r="120" fill="#ffffff"/>
+      <circle cx="860" cy="238" r="100" fill="#326891"/>
+      <circle cx="860" cy="238" r="74" stroke-width="4"/>
+      <circle cx="860" cy="238" r="46" fill="#ffffff"/>
+      <circle cx="860" cy="238" r="15" fill="#f2ece4"/>
+    </g>
+    <!-- loose tail of filament off the last spool -->
+    <path d="M860 138 C 940 138, 1010 120, 1060 150 S 1130 230, 1120 286" stroke="#326891" stroke-width="9"/>
+    <!-- shelf -->
+    <line x1="60" y1="560" x2="1140" y2="560"/>
+  </g>
+</svg>
