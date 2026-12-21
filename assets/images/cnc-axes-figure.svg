@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Diagram of a gantry CNC machine with three arrows marking its axes: left to right along the gantry beam, front to back along the table, and up and down at the spindle">
+  <rect width="1200" height="675" fill="#efe9df"/>
+  <g stroke="#1a1a1a" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- table: top, front and right faces -->
+    <path d="M220 520 L820 520 L980 400 L380 400 Z" fill="#ffffff"/>
+    <path d="M220 520 H820 V565 H220 Z" fill="#e8e2d8"/>
+    <path d="M820 520 L980 400 V445 L820 565 Z" fill="#c9c4bb"/>
+    <!-- workpiece on the table -->
+    <path d="M470 470 L690 470 L740 432 L520 432 Z" fill="#e8c9a8"/>
+    <path d="M470 470 H690 V496 H470 Z" fill="#e8c9a8"/>
+    <path d="M690 470 L740 432 V458 L690 496 Z" fill="#e8c9a8"/>
+    <!-- gantry uprights and beam -->
+    <rect x="284" y="250" width="34" height="212" fill="#ffffff"/>
+    <rect x="884" y="250" width="34" height="212" fill="#ffffff"/>
+    <rect x="270" y="222" width="662" height="52" rx="6" fill="#c9dbe4"/>
+    <!-- spindle carriage, spindle and cutter -->
+    <rect x="548" y="204" width="104" height="124" rx="8" fill="#ffffff"/>
+    <rect x="576" y="328" width="48" height="66" fill="#a94418"/>
+    <path d="M600 394 V448" stroke-width="8"/>
+
+    <!-- X axis: along the beam -->
+    <g stroke="#a94418" stroke-width="12">
+      <path d="M392 160 H808"/>
+    </g>
+    <g fill="#a94418" stroke="none">
+      <path d="M352 160 L400 134 V186 Z"/><path d="M848 160 L800 134 V186 Z"/>
+    </g>
+    <!-- Y axis: along the table depth -->
+    <g stroke="#326891" stroke-width="12">
+      <path d="M918 592 L1046 496"/>
+    </g>
+    <g fill="#326891" stroke="none">
+      <path d="M886 616 L940 606 L909 564 Z"/><path d="M1078 472 L1055 524 L1024 482 Z"/>
+    </g>
+    <!-- Z axis: up and down beside the spindle -->
+    <g stroke="#7a5fb0" stroke-width="12">
+      <path d="M716 300 V412"/>
+    </g>
+    <g fill="#7a5fb0" stroke="none">
+      <path d="M716 262 L690 308 H742 Z"/><path d="M716 450 L690 404 H742 Z"/>
+    </g>
+  </g>
+</svg>

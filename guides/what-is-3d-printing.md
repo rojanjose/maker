@@ -20,8 +20,8 @@ audio: /assets/audio/what-is-3d-printing.m4a
 
 A 3D printer builds a physical object by adding material one thin layer at a
 time — which is why engineers call the whole field **additive manufacturing**.
-It's the opposite of how most things in your workshop get made. A lathe, a CNC
-router or a milling machine is *subtractive*: it starts with a block of
+It's the opposite of how most things in your workshop get made. A lathe, a [CNC
+router](what-is-cnc.html) or a milling machine is *subtractive*: it starts with a block of
 material and cuts away everything that isn't the part. A printer starts with
 nothing and deposits only the material the part needs, layer upon layer, each
 one a fraction of a millimeter thick — about two sheets of paper on a typical

@@ -908,5 +908,221 @@ window.MM_SEARCH_INDEX = [
     url: "sections/hvac.html",
     section: "Section",
     keywords: "hvac section all guides air conditioning heating ventilation ac india mitsubishi"
+  },
+  {
+    title: "What Is CNC? Every Type of Machine, Explained",
+    url: "guides/what-is-cnc.html",
+    section: "CNC Machines · Chapter 1",
+    keywords: "cnc computer numerical control what is cnc explainer router mill lathe subtractive machining types how it works"
+  },
+  {
+    title: "From drawing to cut: how a job happens",
+    url: "guides/what-is-cnc.html#workflow",
+    section: "CNC Machines · In the explainer",
+    keywords: "cad cam g-code post-processor toolpath workflow fusion vcarve carbide create easel grbl zero"
+  },
+  {
+    title: "Axes: what 3, 4 and 5 mean",
+    url: "guides/what-is-cnc.html#axes",
+    section: "CNC Machines · In the explainer",
+    keywords: "axes 3-axis 4-axis 5-axis rotary x y z"
+  },
+  {
+    title: "CNC routers: the wood shop's machine",
+    url: "guides/what-is-cnc.html#routers",
+    section: "CNC Machines · In the explainer",
+    keywords: "cnc router gantry spindle shapeoko onefinity longmill genmitsu 3018 shaper origin wood"
+  },
+  {
+    title: "CNC mills: the metal machine",
+    url: "guides/what-is-cnc.html#mills",
+    section: "CNC Machines · In the explainer",
+    keywords: "cnc mill milling machine vise coolant nomad carvera tormach langmuir machining center metal"
+  },
+  {
+    title: "CNC lathes: round parts",
+    url: "guides/what-is-cnc.html#lathes",
+    section: "CNC Machines · In the explainer",
+    keywords: "cnc lathe turning round parts tormach 8l"
+  },
+  {
+    title: "Cutting sheet: plasma, laser and waterjet",
+    url: "guides/what-is-cnc.html#sheet",
+    section: "CNC Machines · In the explainer",
+    keywords: "plasma table laser cutter waterjet sheet metal crossfire cutting service"
+  },
+  {
+    title: "Which machine for which job",
+    url: "guides/what-is-cnc.html#choosing",
+    section: "CNC Machines · In the explainer",
+    keywords: "which cnc machine comparison router vs mill"
+  },
+  {
+    title: "The landscape right now",
+    url: "guides/what-is-cnc.html#landscape",
+    section: "CNC Machines · In the explainer",
+    keywords: "ball screws linear rails desktop mill free cam machining service"
+  },
+  {
+    title: "Terms you'll hear",
+    url: "guides/what-is-cnc.html#glossary",
+    section: "CNC Machines · In the explainer",
+    keywords: "glossary terms cad cam g-code spindle end mill collet toolpath feeds speeds zero workholding spoilboard gantry"
+  },
+  {
+    title: "CNC Materials and Cutters, Explained: From Pine to Steel",
+    url: "guides/cnc-materials-and-cutters.html",
+    section: "CNC Machines · Chapter 2",
+    keywords: "cnc materials cutters end mills bits feeds and speeds wood plastic aluminum steel what can a cnc cut"
+  },
+  {
+    title: "Wood and sheet goods",
+    url: "guides/cnc-materials-and-cutters.html#wood",
+    section: "CNC Machines · In the guide",
+    keywords: "wood softwood hardwood plywood mdf tear-out sheet goods"
+  },
+  {
+    title: "Plastics and foam",
+    url: "guides/cnc-materials-and-cutters.html#plastics",
+    section: "CNC Machines · In the guide",
+    keywords: "plastics acrylic hdpe delrin acetal polycarbonate foam melting pvc"
+  },
+  {
+    title: "Aluminum and brass",
+    url: "guides/cnc-materials-and-cutters.html#soft-metals",
+    section: "CNC Machines · In the guide",
+    keywords: "aluminum 6061 brass lubricant chip welding"
+  },
+  {
+    title: "Steel, stainless and titanium",
+    url: "guides/cnc-materials-and-cutters.html#hard-metals",
+    section: "CNC Machines · In the guide",
+    keywords: "steel stainless titanium mill coolant"
+  },
+  {
+    title: "Carbon fiber, fiberglass and circuit boards",
+    url: "guides/cnc-materials-and-cutters.html#composites",
+    section: "CNC Machines · In the guide",
+    keywords: "carbon fiber fiberglass g10 fr-4 circuit board pcb dust"
+  },
+  {
+    title: "The cutters",
+    url: "guides/cnc-materials-and-cutters.html#cutters",
+    section: "CNC Machines · In the guide",
+    keywords: "end mill ball nose v-bit upcut downcut compression flutes carbide coating shank router bits"
+  },
+  {
+    title: "Feeds and speeds in plain language",
+    url: "guides/cnc-materials-and-cutters.html#feeds-speeds",
+    section: "CNC Machines · In the guide",
+    keywords: "feeds and speeds chip load rpm feed rate depth of cut stepover"
+  },
+  {
+    title: "What the machine needs",
+    url: "guides/cnc-materials-and-cutters.html#machine-needs",
+    section: "CNC Machines · In the guide",
+    keywords: "what the machine needs rigidity spindle dust collection coolant"
+  },
+  {
+    title: "Every material, side by side",
+    url: "guides/cnc-materials-and-cutters.html#comparison",
+    section: "CNC Machines · In the guide",
+    keywords: "material comparison table cutter machine"
+  },
+  {
+    title: "Holding the work",
+    url: "guides/cnc-materials-and-cutters.html#workholding",
+    section: "CNC Machines · In the guide",
+    keywords: "workholding clamps vise tape super glue tabs vacuum spoilboard"
+  },
+  {
+    title: "Dust, chips and safe working",
+    url: "guides/cnc-materials-and-cutters.html#safety",
+    section: "CNC Machines · In the guide",
+    keywords: "safety dust mdf fire hearing eye protection emergency stop"
+  },
+  {
+    title: "Where to start",
+    url: "guides/cnc-materials-and-cutters.html#choosing",
+    section: "CNC Machines · In the guide",
+    keywords: "where to start first material beginner"
+  },
+  {
+    title: "Terms you'll hear",
+    url: "guides/cnc-materials-and-cutters.html#glossary",
+    section: "CNC Machines · In the guide",
+    keywords: "glossary chip load flute stepover chatter tear-out deflection climb conventional tab carbide"
+  },
+  {
+    title: "Choosing a CNC Machine: A Buyer's Guide for Makers",
+    url: "guides/cnc-machines.html",
+    section: "CNC Machines · Chapter 3",
+    keywords: "cnc buyer's guide choosing a cnc machine best cnc router mill price shapeoko onefinity longmill altmill nomad carvera tormach langmuir genmitsu"
+  },
+  {
+    title: "The classes, by size",
+    url: "guides/cnc-machines.html#classes",
+    section: "CNC Machines · In the guide",
+    keywords: "cnc classes work area size 2x2 4x4 4x8 price"
+  },
+  {
+    title: "Engraver-class routers",
+    url: "guides/cnc-machines.html#engravers",
+    section: "CNC Machines · In the guide",
+    keywords: "3018 genmitsu engraver desktop router beginner cheap"
+  },
+  {
+    title: "Hobby routers",
+    url: "guides/cnc-machines.html#hobby-routers",
+    section: "CNC Machines · In the guide",
+    keywords: "hobby router shapeoko onefinity longmill altmill ball screws linear rails v-wheels spindle trim router"
+  },
+  {
+    title: "Desktop mills",
+    url: "guides/cnc-machines.html#desktop-mills",
+    section: "CNC Machines · In the guide",
+    keywords: "desktop mill nomad 3 carvera air enclosed aluminum"
+  },
+  {
+    title: "Benchtop mills and lathes",
+    url: "guides/cnc-machines.html#benchtop",
+    section: "CNC Machines · In the guide",
+    keywords: "benchtop mill tormach 440m 770m langmuir mr-1 steel lathe 8l"
+  },
+  {
+    title: "Handheld routers and plasma tables",
+    url: "guides/cnc-machines.html#others",
+    section: "CNC Machines · In the guide",
+    keywords: "shaper origin handheld plasma table crossfire"
+  },
+  {
+    title: "Every machine, side by side",
+    url: "guides/cnc-machines.html#comparison",
+    section: "CNC Machines · In the guide",
+    keywords: "cnc machine comparison table price work area"
+  },
+  {
+    title: "What it really costs",
+    url: "guides/cnc-machines.html#extras",
+    section: "CNC Machines · In the guide",
+    keywords: "cost extras cutters dust collection clamps software"
+  },
+  {
+    title: "Which one to buy",
+    url: "guides/cnc-machines.html#which",
+    section: "CNC Machines · In the guide",
+    keywords: "which cnc to buy recommendation"
+  },
+  {
+    title: "Terms you'll hear",
+    url: "guides/cnc-machines.html#glossary",
+    section: "CNC Machines · In the guide",
+    keywords: "work area footprint v-wheels linear rails ball screw closed-loop tool changer probe travel"
+  },
+  {
+    title: "CNC Machines — Section Front",
+    url: "sections/cnc-machines.html",
+    section: "Section",
+    keywords: "cnc section all guides cnc machines routers mills lathes cutters buyer's guide"
   }
 ];

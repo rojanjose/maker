@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Diagram of five CNC cutters above the cuts they make: a flat end mill and its square slot, a ball-nose end mill and its round-bottomed groove, a V-bit and its V-shaped groove, an upcut spiral with an arrow pointing up, and a downcut spiral with an arrow pointing down">
+  <rect width="1200" height="675" fill="#efe9df"/>
+  <g stroke="#1a1a1a" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- 1. flat end mill, centre x=160 -->
+    <rect x="138" y="80" width="44" height="150" fill="#c9c4bb"/>
+    <rect x="138" y="230" width="44" height="190" fill="#ffffff"/>
+    <g stroke-width="4"><path d="M138 290 L182 260"/><path d="M138 335 L182 305"/><path d="M138 380 L182 350"/><path d="M138 420 L182 395"/></g>
+    <path d="M70 450 H138 V510 H182 V450 H250 V590 H70 Z" fill="#e8c9a8"/>
+
+    <!-- 2. ball-nose end mill, centre x=380 -->
+    <rect x="358" y="80" width="44" height="150" fill="#c9c4bb"/>
+    <path d="M358 230 H402 V398 A22 22 0 0 1 358 398 Z" fill="#ffffff"/>
+    <g stroke-width="4"><path d="M358 290 L402 260"/><path d="M358 335 L402 305"/><path d="M358 380 L402 350"/></g>
+    <path d="M290 450 H358 V488 A22 22 0 0 0 402 488 V450 H470 V590 H290 Z" fill="#e8c9a8"/>
+
+    <!-- 3. V-bit, centre x=600 -->
+    <rect x="578" y="80" width="44" height="170" fill="#c9c4bb"/>
+    <path d="M546 250 H654 V320 L600 420 L546 320 Z" fill="#ffffff"/>
+    <path d="M600 320 V420" stroke-width="4"/>
+    <path d="M510 450 H562 L600 512 L638 450 H690 V590 H510 Z" fill="#e8c9a8"/>
+
+    <!-- 4. upcut spiral, centre x=820: flutes rise to the right, chips go up -->
+    <rect x="798" y="80" width="44" height="150" fill="#c9c4bb"/>
+    <rect x="798" y="230" width="44" height="190" fill="#ffffff"/>
+    <g stroke-width="4"><path d="M798 290 L842 260"/><path d="M798 335 L842 305"/><path d="M798 380 L842 350"/><path d="M798 420 L842 395"/></g>
+    <path d="M730 450 H798 V510 H842 V450 H910 V590 H730 Z" fill="#e8c9a8"/>
+    <path d="M880 400 V292" stroke="#a94418" stroke-width="12"/>
+    <path d="M880 250 L852 300 H908 Z" fill="#a94418" stroke="none"/>
+
+    <!-- 5. downcut spiral, centre x=1040: flutes fall to the right, chips go down -->
+    <rect x="1018" y="80" width="44" height="150" fill="#c9c4bb"/>
+    <rect x="1018" y="230" width="44" height="190" fill="#ffffff"/>
+    <g stroke-width="4"><path d="M1018 260 L1062 290"/><path d="M1018 305 L1062 335"/><path d="M1018 350 L1062 380"/><path d="M1018 395 L1062 420"/></g>
+    <path d="M950 450 H1018 V510 H1062 V450 H1130 V590 H950 Z" fill="#e8c9a8"/>
+    <path d="M1100 262 V370" stroke="#326891" stroke-width="12"/>
+    <path d="M1100 412 L1072 362 H1128 Z" fill="#326891" stroke="none"/>
+  </g>
+</svg>

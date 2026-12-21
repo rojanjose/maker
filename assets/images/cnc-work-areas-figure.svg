@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" role="img" aria-label="Diagram of four CNC work areas drawn to scale and nested from one corner: a full 4 by 8 foot sheet, a 4 by 4 foot area, a 2 by 2 foot area and a small desktop area about 12 by 7 inches">
+  <rect width="1200" height="640" fill="#efe9df"/>
+  <!-- scale: 1000 px = 8 ft (2440 mm). All areas share the bottom-left corner at (100, 570). -->
+  <g stroke="#1a1a1a" stroke-width="6" fill="none" stroke-linejoin="round">
+    <!-- 4 x 8 ft sheet -->
+    <rect x="100" y="70" width="1000" height="500" fill="#e8c9a8"/>
+    <!-- 4 x 4 ft -->
+    <rect x="100" y="70" width="500" height="500" fill="#c9dbe4"/>
+    <!-- 2 x 2 ft -->
+    <rect x="100" y="320" width="250" height="250" fill="#dce8f2"/>
+    <!-- desktop engraver, about 300 x 180 mm -->
+    <rect x="100" y="496" width="123" height="74" fill="#ffffff"/>
+    <!-- desktop mill, about 200 x 200 mm, dashed -->
+    <rect x="100" y="488" width="83" height="82" stroke-width="3" stroke-dasharray="3 8"/>
+  </g>
+</svg>
