@@ -8,10 +8,11 @@ section_url: /sections/plastics.html
 subhead: The triangle on the bottom of the tub is the most misread symbol in the house. This chapter follows your recycling from the curb through the machines that sort it, explains which polymers come out the other side as products and which never had a chance, and ends with the rules that make your bin genuinely useful.
 author: rojan.dev
 published: 2026-09-28
-hero: /assets/images/plastics-recycling-hero.svg
-hero_alt: Illustration of a recycling sorting line — a conveyor carrying bottles and tubs toward stacked bales
-hero_caption: The bale is the product. Everything at the plant exists to turn ten thousand mixed decisions at ten thousand bins into one clean, sellable cube of a single polymer.
-hero_credit: "Illustration: Makers Manual"
+updated: 2026-12-20
+hero: /assets/images/plastics-sorting-hero.jpg
+hero_alt: Interior of a large recycling plant seen from above, with lines of conveyors, sorting machines and yellow-railed walkways
+hero_caption: "The bale is the product. Everything in this Brooklyn sorting plant exists to turn ten thousand mixed decisions at ten thousand bins into one clean, sellable cube of a single material."
+hero_credit: 'Photo: <a href="https://commons.wikimedia.org/wiki/File:Recycling_combine_-_Sunset_Pk,_NYC_05.jpg">CaptJayRuffins</a> / Wikimedia Commons (CC BY-SA 4.0, cropped)'
 ---
 
 ## The arrows never promised {#arrows}
@@ -29,12 +30,17 @@ most of it ever would be.
 
 The result is the gap this chapter maps: a public that reads
 "triangle = recyclable," and a recycling system for which that has
-never been close to true. The regulatory tide is turning —
-California now restricts the arrows on products that aren't actually
-recyclable there, and the FTC's Green Guides require "recyclable"
-claims to reflect what most consumers' programs really accept — but
-the mark on the bottom of your tub still means only what Chapter 1
-said: *this is what it's made of.* Nothing more.
+never been close to true. The regulatory tide is turning, slowly. The
+code's own standard swapped the arrows for a plain triangle in 2013,
+though old molds live on. California passed a law reserving the arrows
+for products that are actually recyclable in the state; it was due to
+bite in October 2026, but a federal court blocked its enforcement that
+July, and the challenge was still unresolved when this chapter was
+last updated. And the FTC's Green Guides — guidance, not binding
+rules — say a "recyclable" claim should reflect what most consumers'
+programs really accept. So the mark on the bottom of your tub still
+means only what Chapter 1 said: *this is what it's made of.* Nothing
+more.
 
 ## Follow the tub: from cart to bale {#mrf}
 
@@ -105,6 +111,11 @@ to end, wash tanks, sink-float and all.*
 
 ## Which plastics actually make it {#which-recycle}
 
+<figure>
+  <img src="../assets/images/plastics-bottles-collected.jpg" alt="A dense heap of crushed clear and colored plastic drink bottles collected for recycling">
+  <figcaption>What success looks like: bottles, in bulk, nearly all one polymer. Collected PET like this is the system's best input — and almost the only plastic that arrives this way. <span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Recycling_bottles.JPG">Celinebj</a> / Wikimedia Commons (CC BY-SA 4.0)</span></figcaption>
+</figure>
+
 Now Chapter 1's cast, sorted by their real fates:
 
 <div class="table-scroll">
@@ -140,7 +151,7 @@ Now Chapter 1's cast, sorted by their real fates:
       <tr>
         <td><strong>LDPE (4) film</strong></td>
         <td>Not curbside</td>
-        <td>Chemistry fine, shape fatal — film jams the plant; store drop-off only</td>
+        <td>Chemistry fine, shape fatal — film jams the plant; store drop-off is the only route, and a leaky one (see the at-home rules)</td>
       </tr>
       <tr>
         <td><strong>PS (6) &amp; foam</strong></td>
@@ -182,6 +193,19 @@ The measured reality, so the rest of the chapter has scale:
 - Recycled content in new plastic products remains under 10 %
   globally — virgin resin is usually cheaper, which is the economic
   headwind under everything above.
+- For decades a large part of what rich countries counted as
+  "recycled" was really **exported**. China alone took nearly half of
+  all the plastic scrap ever traded across borders — until it banned
+  the imports at the start of 2018. Bales piled up, some towns dropped
+  plastics from their programs, and since 2021 an international
+  agreement has restricted shipping mixed plastic scrap to anyone
+  else. The modest figures above are what's left when the scrap has
+  to be dealt with at home.
+
+<figure>
+  <img src="../assets/images/plastics-reverse-vending.jpg" alt="A row of four reverse vending machines in a blue roadside kiosk signed 'Make your change here' with a 10-cent refund mark">
+  <figcaption>Deposit return in practice: reverse vending machines at a container-deposit point in Victoria, Australia, paying 10 cents a container. Put a price on the empty and most of them come back. <span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Closeup_of_Reverse_Vending_Machine_for_Victoria%27s_Container_Deposit_Scheme_in_Sunshine.jpg">Sgroey</a> / Wikimedia Commons (CC BY 4.0)</span></figcaption>
+</figure>
 
 None of this argues the bin is pointless: a recycled PET bottle or
 HDPE jug is a genuine, measured win — less energy, less virgin
@@ -206,8 +230,10 @@ undoing the polymer itself:
   included, which mechanical recycling can't upgrade. Commercial
   plants exist today; it's the most credible of the family.
 - **Enzymatic recycling** — engineered PET-eating enzymes doing the
-  same unzipping in warm water — has moved from lab celebrity to
-  first industrial plants and is worth watching.
+  same unzipping in warm water — works at demonstration scale, but
+  the first full-size plant, planned by Carbios in northeastern
+  France, has been on hold since late 2024 while the company tries to
+  close its financing. Worth watching; not yet worth counting on.
 
 The honest summary: chemical recycling is real, useful and growing —
 and it currently handles well under one percent of plastic waste,
@@ -231,10 +257,15 @@ Everything above compresses into a short list. The theme:
    (and one moldy container can spoil a load's grade). Spotless
    isn't required; empty is.
 4. **No bags, no film, no tanglers.** Bags jam the screens; hoses
-   and cords stop the plant. Bag drop-off bins at grocery stores
-   are the film route where they exist — and never put your
-   recyclables *inside* a trash bag; bagged loads get landfilled
-   unopened at many MRFs.
+   and cords stop the plant. And never put your recyclables *inside*
+   a trash bag; bagged loads get landfilled unopened at many MRFs.
+   Bag drop-off bins at grocery stores are the film route where they
+   exist — with an asterisk. When ABC News hid 46 trackers in
+   dropped-off bags in 2023, half last pinged at landfills or trash
+   incinerators and the vast majority never reached a bag recycler;
+   the national drop-off directory went dark that year (an
+   industry-run replacement launched in 2025). Use the bin for clean, dry bags and wrap if
+   your store has one; the surer fix is bringing fewer home.
 5. **No wish-cycling.** Tossing the dubious thing in "just in case"
    feels virtuous and does harm — sorting costs, contaminated
    bales, jammed machines. When in doubt, throw it out (or better,
@@ -247,6 +278,11 @@ Everything above compresses into a short list. The theme:
    post-consumer content is the demand side of everything above.
 
 ## Microplastics: the open file {#microplastics}
+
+<figure>
+  <img src="../assets/images/plastics-microplastics-fingertip.jpg" alt="A fingertip in close-up with a scatter of tiny plastic fragments on it">
+  <figcaption>Microplastics at fingertip scale. Anything under 5 mm counts, and most of what's out there is far smaller than these. <span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Microplastics_-_P061337-107607.jpg">European Commission (Lukasz Kobus)</a> / Wikimedia Commons (CC BY 4.0)</span></figcaption>
+</figure>
 
 No honest recycling chapter ends without the newer problem.
 **Microplastics** — fragments under 5 mm — now turn up everywhere
@@ -280,9 +316,26 @@ Ranked by measured effect, the short honest list:
    worth making.
 4. **Recycle the short list, cleanly.** Bottles, jugs, accepted
    tubs, caps on — done right, per the rules above.
-5. **Route the specials.** Film to store drop-off; electronics,
-   which carry their plastics *and* metals, to e-waste collection —
-   never the bin.
+5. **Route the specials.** Film to store drop-off where one exists
+   (mind the asterisk above); electronics, which carry their
+   plastics *and* metals, to e-waste collection — never the bin.
+
+Two bigger levers sit above anything a household does, and both are
+too new to rank. **Producer-responsibility laws** (EPR, for extended
+producer responsibility) bill the companies that sell packaging for
+the cost of collecting and recycling it, with higher fees on the
+formats that can't be recycled — which gives the people who design a
+chip bag a reason to care what happens to it. Long standard in Europe
+and Canada, they have now passed in seven US states: Maine, Oregon,
+Colorado, California, Minnesota, Maryland and Washington. Oregon's
+program started operating in 2025; the rest are phasing in. And
+since 2022 the world's governments have been negotiating a binding
+**global plastics treaty**. The talks were meant to finish in 2024;
+they broke up without agreement in Busan that December and again in
+Geneva in August 2025, split over whether a treaty should limit how
+much plastic is made or only manage the waste. Negotiations resumed
+under a new chair in 2026, and when this chapter was last updated
+there was still no treaty.
 
 The material itself was never the villain of this section — Chapters
 1 through 3 are a catalog of jobs plastic does better than anything
@@ -312,6 +365,8 @@ back into raw material a factory will buy.
 - **Downcycling** — recycling into a lesser, unrecyclable product (bottle → carpet); the common case.
 - **Closed loop** — recycling a product back into the same product (bottle → bottle); the rare, best case.
 - **Wish-cycling** — binning non-recyclables "just in case"; actively harmful to the sort.
+- **Deposit return** — a refundable charge on each bottle or can (a "bottle bill"); the best-proven way to get containers back.
+- **EPR (extended producer responsibility)** — laws that make packaging producers pay for collecting and recycling what they sell.
 - **Depolymerization / pyrolysis** — chemical recycling: unzipping PET to its monomers, or cooking polyolefins back to oil.
 
 ## References {#references}
@@ -321,11 +376,19 @@ back into raw material a factory will buy.
 3. NPR / PBS Frontline, [Plastic Wars — "How Big Oil Misled The Public Into Believing Plastic Would Be Recycled"](https://www.npr.org/2020/09/11/897692090/how-big-oil-misled-the-public-into-believing-plastic-would-be-recycled) — the 2020 investigation behind the arrows history in § 1.
 4. Association of Plastic Recyclers, [Recycling resources](https://plasticsrecycling.org) — the industry body behind caps-on guidance and bale-grade specifications.
 5. The Recycling Partnership, [State of Recycling reports](https://recyclingpartnership.org) — US curbside capture data, including what share of recyclables never reaches the cart.
-6. Container Recycling Institute, [Bottle bill resources](https://www.container-recycling.org) — the deposit-return data behind § 8's ranking.
+6. Container Recycling Institute, [Bottle bill resources](https://www.container-recycling.org) — the deposit-return data behind § 9's ranking.
 7. FTC, [Green Guides](https://www.ftc.gov/news-events/topics/truth-advertising/green-guides) — what "recyclable" is legally allowed to mean on a US label.
 8. Science, [Production, use, and fate of all plastics ever made (Geyer, Jambeck & Law, 2017)](https://www.science.org/doi/10.1126/sciadv.1700782) — the landmark accounting every number above descends from.
+9. Science Advances, [The Chinese import ban and its impact on global plastic waste trade (Brooks, Wang & Jambeck, 2018)](https://doi.org/10.1126/sciadv.aat0131) — how much scrap China took, and what its 2018 ban displaced. The [Basel Convention's plastic-waste amendments](https://www.basel.int/Implementation/Plasticwaste/Amendments/Overview/tabid/8426/Default.aspx) followed in 2021.
+10. ABC News, [We put dozens of trackers in plastic bags for recycling. Many were trashed.](https://abcnews.go.com/US/put-dozens-trackers-plastic-bags-recycling-trashed/story?id=99509422) — the 2023 investigation behind the store drop-off asterisk.
+11. Resource Recycling, [Industry-managed film drop-off guide launches](https://resource-recycling.com/plastics/2025/01/15/industry-managed-film-drop-off-guide-launches/) — the 2023 directory shutdown and its 2025 replacement.
+12. CalRecycle, [Recycling labels: SB 343](https://calrecycle.ca.gov/wcs/recyclinglabels/) — California's "truth in labeling" law; see also Sidley's note on [the July 2026 injunction](https://environmentalhealthsafetybrief.sidley.com/2026/07/17/court-order-blocks-enforcement-of-californias-sb-343-recycling-law-and-could-impact-states-extended-producer-responsibility-program/).
+13. Sustainable Packaging Coalition, [Guide to EPR proposals](https://epr.sustainablepackaging.org/) — state-by-state tracker of US packaging producer-responsibility laws.
+14. UNEP, [Talks on global plastic pollution treaty adjourn without consensus](https://www.unep.org/news-and-stories/press-release/talks-global-plastic-pollution-treaty-adjourn-without-consensus) — the August 2025 Geneva session; UNEP's negotiating-committee pages carry the current status.
+15. Carbios, [Longlaville plant financing update](https://www.carbios.com/en/supported-by-significant-progress-in-the-financing-of-its-industrial-project-in-france-carbios-confirms-its-objective-to-build-the-longlaville-plant/) — the company's own account of the delayed first enzymatic recycling plant.
 {: .references}
 
-*Links accessed September 2026. Rates and program rules change and
+*Links checked December 2026. Rates and program rules change and
 vary by locality — your hauler's accepted-items list is the governing
-document at your curb.*
+document at your curb. Photographs are from Wikimedia Commons under
+the licenses noted in their captions.*

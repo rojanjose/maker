@@ -520,6 +520,12 @@ window.MM_SEARCH_INDEX = [
     keywords: "rotomolding rotational molding cooler kayak tank seamless hollow premium"
   },
   {
+    title: "Foam, Melamine and Fleece: The Processes That Don't Fit",
+    url: "guides/plastics-manufacturing.html#other-processes",
+    section: "Plastics · In the guide",
+    keywords: "foam polystyrene eps bead molding styrofoam melamine compression molding bottle caps polyester fleece fiber melt spinning spinneret"
+  },
+  {
     title: "Reading Quality off the Manufacturing",
     url: "guides/plastics-manufacturing.html#quality-tells",
     section: "Plastics · In the guide",
@@ -559,7 +565,7 @@ window.MM_SEARCH_INDEX = [
     title: "Plastic and Food Safety, Honestly",
     url: "guides/plastics-field-guide.html#safety",
     section: "Plastics · In the guide",
-    keywords: "safety bpa bps phthalates leaching migration microwave safe dishwasher food contact scratched containers baby"
+    keywords: "safety bpa bps phthalates leaching migration microwave safe dishwasher food contact scratched containers baby eu ban bisphenol fda"
   },
   {
     title: "Products by Plastic: The Master Table",
@@ -583,7 +589,7 @@ window.MM_SEARCH_INDEX = [
     title: "The Chasing-Arrows Myth",
     url: "guides/plastics-recycling.html#arrows",
     section: "Plastics · In the guide",
-    keywords: "chasing arrows myth recycling symbol history industry green guides california recyclable claims"
+    keywords: "chasing arrows myth recycling symbol history industry green guides california sb 343 recyclable claims labeling law"
   },
   {
     title: "Inside the Sorting Plant (MRF)",
@@ -601,13 +607,13 @@ window.MM_SEARCH_INDEX = [
     title: "Chemical and Advanced Recycling",
     url: "guides/plastics-recycling.html#chemical",
     section: "Plastics · In the guide",
-    keywords: "chemical recycling advanced pyrolysis depolymerization enzymatic pet promise reality"
+    keywords: "chemical recycling advanced pyrolysis depolymerization enzymatic carbios pet promise reality"
   },
   {
     title: "Recycling Right at Home",
     url: "guides/plastics-recycling.html#at-home",
     section: "Plastics · In the guide",
-    keywords: "recycle right caps on rinse no bags wish-cycling contamination store drop-off rules what goes in the bin"
+    keywords: "recycle right caps on rinse no bags plastic bag film wish-cycling contamination store drop-off rules what goes in the bin"
   },
   {
     title: "Microplastics",
@@ -619,7 +625,7 @@ window.MM_SEARCH_INDEX = [
     title: "What Actually Helps",
     url: "guides/plastics-recycling.html#what-works",
     section: "Plastics · In the guide",
-    keywords: "what helps reduce reuse deposit return bottle bill recycled content buy recycled"
+    keywords: "what helps reduce reuse deposit return bottle bill recycled content buy recycled epr extended producer responsibility global plastics treaty policy"
   },
   {
     title: "Glossary: Recycling Terms",

@@ -8,10 +8,11 @@ section_url: /sections/plastics.html
 subhead: You touch fifty plastics before breakfast and most of us can't name three. They are not one material — they're a family of very different ones, each hired for a specific job. This chapter teaches you to read the plastic in your hand, and everything else in this section builds on it.
 author: rojan.dev
 published: 2026-09-28
-hero: /assets/images/plastics-hero.svg
-hero_alt: Illustration of a lineup of household plastics — a clear bottle, a milk jug, a food tub and a draped film bag
-hero_caption: Four objects, four different materials. The triangle on the bottom tells you which — once you know what it's actually saying.
-hero_credit: "Illustration: Makers Manual"
+updated: 2026-12-20
+hero: /assets/images/plastics-codes-hero.jpg
+hero_alt: Close-up of several plastic containers and lids showing their recycling triangles, numbered 1, 2, 5, 6 and 7
+hero_caption: "A handful of household objects, each a different material. The triangle tells you which — once you know what it's actually saying."
+hero_credit: 'Photo: <a href="https://commons.wikimedia.org/wiki/File:Recycling_codes_on_products.jpg">Z22</a> / Wikimedia Commons (CC BY-SA 3.0, cropped)'
 ---
 
 ## Why learning plastics pays {#why-plastics}
@@ -29,9 +30,11 @@ therefore what quality looks like (Chapter 2). It tells you **which
 products to buy and how to use them safely** — what can take a
 microwave, a dishwasher, a freezer (Chapter 3). And it tells you **what
 actually happens when you throw it away** — the gap between the
-recycling triangle and reality is the subject of Chapter 4. This chapter
-is the foundation: the vocabulary, the six polymers, and how to identify
-them with nothing but your hands.
+recycling triangle and reality is the subject of Chapter 4, and
+[Chapter 5](plastics-reclaiming.html) follows the two plastics that
+really do come back through the plant that turns bottles into pellets
+again. This chapter is the foundation: the vocabulary, the six polymers,
+and how to identify them with nothing but your hands.
 
 ## What a plastic actually is {#what-plastic-is}
 
@@ -70,7 +73,10 @@ code**, introduced by the plastics industry in 1988, and here is the
 most important sentence in this chapter: **it identifies what the item
 is made of — it does not promise that anyone will recycle it.** The
 arrows are the most successful piece of ambiguous graphic design of the
-twentieth century, and Chapter 4 takes the myth apart properly. For
+twentieth century, and Chapter 4 takes the myth apart properly. (The
+code's keepers eventually agreed: it is now an ASTM standard, and since
+2013 that standard has specified a plain solid triangle instead of the
+arrows — though most molds in service still carry the old mark.) For
 now, use the code for what it's genuinely good at: naming the polymer.
 
 <div class="table-scroll">
@@ -189,7 +195,7 @@ showing a white stress line. Like PET, it has a real recycling market.
 wire insulation, garden hoses, cheap shower curtains, some cling wraps,
 inflatable anything, "vinyl" flooring and upholstery.
 
-PVC is the odd one out among the six: nearly half its weight is
+PVC is the odd one out among the six: more than half its weight is
 **chlorine**, which makes it cheap, flame-resistant and immensely
 durable in construction — PVC pipe in a wall is good for half a
 century. Pure PVC is rigid; to make it floppy, manufacturers blend in
@@ -319,9 +325,11 @@ Four hand tests identify most household plastic in seconds:
    faintly plasticky-smelling: plasticized PVC. Hard, cold and
    ceramic-like: melamine.
 4. **Float it** (a scrap, in a glass of water). PP, HDPE and LDPE
-   float — they're lighter than water. PET, PVC and PS sink. This one
-   test cuts the field in half, and Chapter 4 reveals it's exactly how
-   recycling plants separate bottle flakes from their caps.
+   float — they're lighter than water. PET, PVC and solid PS sink.
+   (Foam polystyrene floats, but only because it is mostly air; crush a
+   crumb of it and it behaves.) This one test cuts the field in half,
+   and Chapter 4 reveals it's exactly how recycling plants separate
+   bottle flakes from their caps.
 
 ## The master table {#properties}
 
@@ -436,14 +444,14 @@ the telltale marks each one leaves behind.
 
 ## References {#references}
 
-1. ASTM International, [D7611 — Standard Practice for Coding Plastic Manufactured Articles for Resin Identification](https://www.astm.org/d7611_d7611m-21e01.html) — the current standard behind the 1–7 codes (successor to the 1988 SPI system).
+1. ASTM International, [D7611 — Standard Practice for Coding Plastic Manufactured Articles for Resin Identification](https://www.astm.org/d7611_d7611m-21.html) — the current standard behind the 1–7 codes (successor to the 1988 SPI system; the 2013 revision replaced the chasing arrows with a solid triangle).
 2. British Plastics Federation, [Plastipedia](https://www.bpf.co.uk/plastipedia/default.aspx) — accessible reference chemistry and applications for every polymer in this chapter.
 3. US FDA, [Food ingredients and packaging](https://www.fda.gov/food/food-ingredients-packaging) — how food-contact plastics are regulated in the US.
 4. Wikipedia: [Polyethylene terephthalate](https://en.wikipedia.org/wiki/Polyethylene_terephthalate), [High-density polyethylene](https://en.wikipedia.org/wiki/High-density_polyethylene), [Polyvinyl chloride](https://en.wikipedia.org/wiki/Polyvinyl_chloride), [Polypropylene](https://en.wikipedia.org/wiki/Polypropylene), [Polystyrene](https://en.wikipedia.org/wiki/Polystyrene) — properties tables and history for each polymer.
-5. American Chemistry Council, [Plastics](https://www.americanchemistry.com/industry-groups/plastics) — industry data on resins and applications (read alongside Chapter 4's independent sources).
+5. American Chemistry Council, [Plastics](https://www.americanchemistry.com/chemistry-in-america/chemistry-in-everyday-products/plastics) — industry data on resins and applications (read alongside Chapter 4's independent sources).
 {: .references}
 
-*Links accessed September 2026. Temperature figures are typical for
+*Links checked December 2026. Temperature figures are typical for
 household grades and vary by formulation — an item's own markings
 always govern. Photographs are from Wikimedia Commons under the
 licenses noted in their captions.*

@@ -8,10 +8,11 @@ section_url: /sections/plastics.html
 subhead: Chapter 4 followed your tub as far as the bale. This chapter follows the bale the rest of the way — through the debaler, the grinder, the hot wash and the sink-float tank, out the other end as pellets a factory will buy. It's the least seen industrial process in this section, and the one that decides whether recycling is real.
 author: rojan.dev
 published: 2026-09-28
-hero: /assets/images/plastics-reclaiming-hero.svg
-hero_alt: Illustration of a compressed bale of bottles becoming a scatter of flakes and then a mound of pellets, left to right
-hero_caption: The whole chapter in one line — bale, flake, pellet. Everything in between is washing, sorting and chemistry earning back what the first life spent.
-hero_credit: "Illustration: Makers Manual"
+updated: 2026-12-20
+hero: /assets/images/plastics-pellets-hero.jpg
+hero_alt: A mound of small blue recycled-plastic pellets
+hero_caption: "Where the chapter ends: recycled plastic, back as pellets a factory will buy. Everything before this is washing, sorting and chemistry earning back what the first life spent."
+hero_credit: 'Photo: <a href="https://commons.wikimedia.org/wiki/File:Pl%C3%A1stico_en_pelet.jpg">ISIPLAST</a> / Wikimedia Commons (CC BY-SA 4.0, cropped)'
 ---
 
 ## The two survivors {#two-survivors}
@@ -207,8 +208,8 @@ long-lived products that park the material for decades.
 
 ## The ledger: yield, quality, economics {#ledger}
 
-What does the whole line add up to? Three honest numbers close the
-chapter:
+What does the whole line add up to? The two plants, side by side,
+close the chapter:
 
 <div class="table-scroll">
   <table class="compare">
@@ -288,7 +289,7 @@ waiting for them.
 
 ## References {#references}
 
-1. Association of Plastic Recyclers, [Model bale specifications](https://plasticsrecycling.org/model-bale-specs) and [APR Design® Guide](https://plasticsrecycling.org/apr-design-guide) — the bale grades, contaminant limits and design-for-recycling rules this chapter's specs come from.
+1. Association of Plastic Recyclers, [Model bale specifications](https://plasticsrecycling.org/model-bale-specifications) and [APR Design® Guide](https://plasticsrecycling.org/apr-design-guide) — the bale grades, contaminant limits and design-for-recycling rules this chapter's specs come from.
 2. US FDA, [Recycled plastics in food packaging](https://www.fda.gov/food/packaging-food-contact-substances-fcs/recycled-plastics-food-packaging) — the letter-of-no-objection process behind food-grade rPET and rHDPE.
 3. NAPCOR, [PET recycling reports](https://napcor.com/reports-resources/) — annual US PET collection, reclamation capacity and rPET end-market data.
 4. Wikipedia, [PET bottle recycling](https://en.wikipedia.org/wiki/PET_bottle_recycling) — a solid technical walkthrough of wash lines, sink-float, SSP and super-clean processes, with literature.
@@ -296,7 +297,7 @@ waiting for them.
 6. US EPA, [Plastics: Material-Specific Data](https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling/plastics-material-specific-data) — the collection-rate context these plants operate in.
 {: .references}
 
-*Links accessed September 2026. Temperatures, tolerances and yields
+*Links checked December 2026. Temperatures, tolerances and yields
 are typical industry figures — individual plants and specs vary.
 Photographs are from Wikimedia Commons under the licenses noted in
 their captions.*

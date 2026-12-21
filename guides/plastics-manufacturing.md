@@ -8,10 +8,11 @@ section_url: /sections/plastics.html
 subhead: Every plastic object in your house was made one of five ways, and each way signs its work — a gate dot, a pinch-off seam, a thinned corner. Learn the five processes and you can pick up any object and read how it was born, what its tooling cost, and where its quality lives.
 author: rojan.dev
 published: 2026-09-28
-hero: /assets/images/plastics-molding-hero.svg
-hero_alt: Illustration of an open injection mold with a molded part between its halves and a hopper of plastic pellets above
-hero_caption: The mold is the product. The machine just brings the heat and the pressure — the money and the quality live in the steel.
-hero_credit: "Illustration: Makers Manual"
+updated: 2026-12-20
+hero: /assets/images/plastics-mold-hero.jpg
+hero_alt: A retired steel LEGO injection mold, its two halves open, displayed on a giant red LEGO brick with a brass plaque
+hero_caption: "The mold is the product. This one, retired by LEGO after pressing out 120 million bricks, is where the money and the quality live — the machine just brings the heat and the pressure."
+hero_credit: 'Photo: <a href="https://commons.wikimedia.org/wiki/File:Breaking_the_Mold_(4037504971).jpg">Steve Jurvetson</a> / Wikimedia Commons (CC BY 2.0, cropped)'
 ---
 
 ## The factory in your hand {#factory-in-hand}
@@ -22,7 +23,9 @@ syllabus — five processes account for nearly every plastic thing you
 own — and each process leaves fingerprints. Once you know them, a
 bottle cap confesses the mold it came from, a milk jug shows you the
 seam where it was pinched shut, and the difference between a good
-container and a cheap one becomes visible instead of vague.
+container and a cheap one becomes visible instead of vague. (The
+"nearly" is honest: foam, melamine and fleece come from elsewhere, and
+[they get their own short section](#other-processes) below.)
 
 That last part is the practical payoff. "Quality" in plastic goods is
 mostly *manufacturing* quality — wall consistency, clean molding,
@@ -95,7 +98,7 @@ was paid for in the steel.
 - **ejector-pin circles** — shallow ghost rings, usually on the
   unseen face, where the pins pushed the part free.
 
-Find those three on a bottle cap and you've read your first object.
+Find those three on a container lid and you've read your first object.
 
 ## Blow molding: everything hollow {#blow}
 
@@ -107,8 +110,10 @@ Find those three on a bottle cap and you've read your first object.
 **Makes:** every bottle and jug in the house — plus watering cans,
 fuel cans and coolers' liners.
 
-Hollow shapes can't be injection molded (there'd be no way to get a
-core out), so bottles are *inflated*: a molten tube or pre-form is
+A narrow-necked hollow shape can't be injection molded — there'd be
+no way to pull the core back out through the neck. (Open-mouthed
+hollows like buckets, tubs and cups are fine; the core simply
+withdraws.) So bottles are *inflated*: a molten tube or pre-form is
 clamped in a mold and blown up with air like a balloon until it takes
 the mold's shape. Two variants dominate, and you can tell them apart
 in your recycling bin:
@@ -198,12 +203,44 @@ powder coats the interior evenly; cooled, it yields a one-piece,
 seamless, stress-free hollow part with no gate, no parting flash and
 walls of remarkably even thickness. The cycle takes minutes to
 hours — the opposite of injection molding's seconds — but the tooling
-is cheap and the parts are nearly indestructible, which is why every
-premium cooler is rotomolded and says so in its marketing.
+is cheap and the parts are nearly indestructible, which is why most
+premium hard coolers are rotomolded and say so in their marketing.
 
 **Its signature:** a slightly pebbly matte surface, no seams or gate
 marks anywhere, and a solid, even heft. If a large hollow object feels
 like one continuous material with no thin spots — it was rotomolded.
+
+## The ones that don't fit: foam, melamine and fleece {#other-processes}
+
+Five processes cover *nearly* everything, and three objects from
+Chapter 1 are the reason for the "nearly":
+
+- **Foam polystyrene is steamed, not injected.** Tiny PS beads loaded
+  with a blowing agent are pre-puffed, poured into a mold and hit with
+  steam; they swell, fuse and fill the cavity. That's **bead-foam
+  molding**, and its tell is the pebbled pattern of fused beads you
+  can see on any foam cooler or packing block. Foam meat trays and
+  takeout clamshells take a different route — polystyrene is extruded
+  as a foamed sheet and then thermoformed — which is why their surface
+  is smooth, with no beads at all.
+- **Melamine plates are pressed and baked.** A thermoset can't be
+  melted and injected like the others, so a measured charge of
+  melamine resin is squeezed between heated mold halves, where it
+  cures for good: **compression molding**. No gate dot anywhere, and a
+  dense, ceramic heft. The same idea, run at furious speed on
+  thermoplastics, makes a large share of the world's bottle caps — so
+  a cap with no gate mark inside wasn't short-changed, it was pressed.
+- **Polyester fleece is extrusion taken to its limit.** Molten PET is
+  pushed through a **spinneret** — a die with hundreds of hair-fine
+  holes — and the filaments are stretched as they cool, aligning the
+  chains just as bottle-blowing does. Cut, spun into yarn, knitted and
+  brushed, that's a fleece jacket; **melt spinning** is the process
+  behind every synthetic fiber in your closet.
+
+And one process needs no mold at all: a 3D printer builds a part from
+a spool of these same thermoplastics, one layer at a time — slow and
+tool-free where everything above is fast and tooling-bound. Our
+[3D-printing explainer](what-is-3d-printing.html) picks that story up.
 
 ## Reading quality off the process {#quality-tells}
 
@@ -302,17 +339,20 @@ safety rules for food, microwaves and dishwashers.
 - **Pinch-off** — the seam where extrusion blow molding squeezes the molten tube shut; the line on a jug's base.
 - **Die** — the shaped opening extrusion pushes melt through, defining the profile's cross-section.
 - **Blown film** — film made by inflating an extruded tube into a huge thin-walled bubble; bags and liners.
+- **Bead-foam molding** — steaming pre-puffed polystyrene beads in a mold until they fuse; foam coolers and packing blocks.
+- **Compression molding** — pressing a measured charge of material between heated mold halves; melamine plates and many bottle caps.
+- **Spinneret / melt spinning** — a die with hundreds of fine holes, and the process of drawing molten polymer through it into fiber.
 - **Regrind** — factory scrap reground and blended back into the resin feed.
 - **Flash / sink mark / short shot / weld line** — the four classic molding defects: parting-line fins, cooling dimples, unfilled detail, and fused melt-front seams.
 
 ## References {#references}
 
 1. British Plastics Federation, [Plastics processes](https://www.bpf.co.uk/plastipedia/processes/default.aspx) — clear, illustrated overviews of every process in this chapter.
-2. Wikipedia: [Injection moulding](https://en.wikipedia.org/wiki/Injection_moulding), [Blow molding](https://en.wikipedia.org/wiki/Blow_molding), [Thermoforming](https://en.wikipedia.org/wiki/Thermoforming), [Rotational molding](https://en.wikipedia.org/wiki/Rotational_molding), [Plastic extrusion](https://en.wikipedia.org/wiki/Plastics_extrusion) — deeper mechanics and history for each.
+2. Wikipedia: [Injection moulding](https://en.wikipedia.org/wiki/Injection_moulding), [Blow molding](https://en.wikipedia.org/wiki/Blow_molding), [Thermoforming](https://en.wikipedia.org/wiki/Thermoforming), [Rotational molding](https://en.wikipedia.org/wiki/Rotational_molding), [Plastic extrusion](https://en.wikipedia.org/wiki/Plastics_extrusion), [Compression molding](https://en.wikipedia.org/wiki/Compression_molding), [Melt spinning](https://en.wikipedia.org/wiki/Melt_spinning) — deeper mechanics and history for each.
 3. Protolabs, [Injection molding design guidelines](https://www.protolabs.com/resources/design-tips/) — a manufacturer's own rules on gates, ejector pins, sink and draft; excellent for seeing the tells from the designer's side.
 4. American Chemistry Council, [How plastics are made](https://www.americanchemistry.com/chemistry-in-america/chemistry-in-everyday-products/plastics) — the monomer-to-resin upstream story.
 {: .references}
 
-*Links accessed September 2026. Tooling figures are typical US ranges
+*Links checked December 2026. Tooling figures are typical US ranges
 and vary enormously with size, cavities and steel. Photographs are
 from Wikimedia Commons under the licenses noted in their captions.*

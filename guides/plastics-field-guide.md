@@ -8,10 +8,11 @@ section_url: /sections/plastics.html
 subhead: Walk the house polymer by polymer&#58; which products each plastic dominates and why, the quality tells worth checking in the aisle, the failure modes that say "replace me" — and one clear-eyed section on safety that separates what's known from what's marketing.
 author: rojan.dev
 published: 2026-09-28
-hero: /assets/images/plastics-field-guide-hero.svg
-hero_alt: Illustration of a kitchen shelf holding a row of plastic containers, a pitcher, a cutting board and stacked tubs
-hero_caption: A shelf is a materials library. Every object on it was assigned its polymer for a reason — and fails in that polymer's characteristic way.
-hero_credit: "Illustration: Makers Manual"
+updated: 2026-12-20
+hero: /assets/images/plastics-kitchen-hero.jpg
+hero_alt: A dish rack beside a kitchen sink stacked with brightly colored plastic bowls, a colander, lids and containers
+hero_caption: "A dish rack is a materials library. Every object in it was assigned its polymer for a reason — and fails in that polymer's characteristic way."
+hero_credit: 'Photo: <a href="https://commons.wikimedia.org/wiki/File:Diskst%C3%A4ll.jpg">Moralist</a> / Wikimedia Commons (public domain, cropped)'
 ---
 
 ## How to use this guide {#how-to-use}
@@ -51,6 +52,11 @@ it's the one plastic with a strong afterlife, as Chapter 4 shows — so
 let it go.
 
 ## HDPE: the utility fleet {#hdpe-products}
+
+<figure>
+  <img src="../assets/images/plastics-cutting-board.jpg" alt="A white plastic cutting board scored with fine knife marks and faint stains, with a paring knife and two small white aubergines on it">
+  <figcaption>A plastic cutting board in honest middle age: a mesh of knife scars, and the stains that settle into them. The scars are the replace-when clock. <span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:05_octobre_2014_-_Plantes_%C3%A0_%C5%93ufs_-_cuieillette_-_001_zoom.jpg">FarceRéjeane</a> / Wikimedia Commons (CC BY-SA 4.0)</span></figcaption>
+</figure>
 
 **Its territory:** milk and juice jugs, detergent, bleach and shampoo
 bottles, buckets, trash cans, cutting boards, coolers' bodies, plastic
@@ -108,6 +114,11 @@ is the point, not by default.
 
 ## PP: everything that meets heat and food {#pp-products}
 
+<figure>
+  <img src="../assets/images/plastics-pp-tubs.jpg" alt="A stack of milky-translucent plastic food containers with a patterned lid on a wooden table">
+  <figcaption>Milky-translucent, evenly walled, lid seated flat: the typical look of an unpigmented polypropylene food tub, the plainest member of the food-plus-heat franchise. <span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:At_Tenerife_2023_762.jpg">Mike Peel</a> / Wikimedia Commons (CC BY-SA 4.0, cropped)</span></figcaption>
+</figure>
+
 **Its territory:** food-storage containers and their lids, yogurt and
 deli tubs, bottle caps, straws, baby bottles (with silicone nipples),
 electric-kettle bodies, dishwasher interiors, lunch boxes, food
@@ -149,6 +160,11 @@ from hot oily leftovers longer than the ride home.
 
 ## PC and Tritan: the clear and tough tier {#pc-tritan}
 
+<figure>
+  <img src="../assets/images/plastics-tritan-bottle.jpg" alt="A translucent red wide-mouth water bottle with a white screw cap standing on a rock, autumn trees blurred behind it">
+  <figcaption>The archetype of the clear-and-tough tier. This wide-mouth bottle was polycarbonate until 2008; the same shape has been molded in Tritan ever since. <span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Nalgene_Wide_Mouth_water_bottle_(49126638263).jpg">Olgierd</a> / Wikimedia Commons (CC BY 2.0)</span></figcaption>
+</figure>
+
 **Its territory:** premium reusable water bottles and drinkware,
 blender jars, safety glasses, greenhouse glazing; older baby bottles
 and food containers were PC before the market moved.
@@ -185,6 +201,11 @@ dies, almost never the shell.
 
 ## Melamine and nylon: the specialists {#melamine-nylon}
 
+<figure>
+  <img src="../assets/images/plastics-melamine-dinnerware.jpg" alt="A cream bowl stacked on two blue-and-white patterned plates, all in glossy melamine">
+  <figcaption>Melamine dinnerware: glossy, ceramic-looking and close to unbreakable — and, as a thermoset, strictly a serving surface, never a microwave dish. <span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Melamine_dinnerware.JPG">Dwight Burdette</a> / Wikimedia Commons (CC BY 3.0)</span></figcaption>
+</figure>
+
 **Melamine** (the household thermoset from Chapter 1) makes the
 picnic and toddler plates that bounce instead of shattering, and it
 earns its place — with two hard rules. Never in the microwave (it
@@ -217,11 +238,20 @@ with contact time, and with surface damage.
 **BPA, the story and the lesson.** Bisphenol A is a building block of
 polycarbonate and some can linings; it's weakly estrogen-mimicking,
 and its detection in humans drove PC out of baby bottles (banned for
-that use in the US in 2012) and most drinkware. The honest sequel:
-some "BPA-free" products simply switched to cousin molecules (BPS,
-BPF) with similar question marks — which is why the durable advice is
-not "buy the sticker" but **prefer polymers that never needed
-bisphenols at all: PP, HDPE, Tritan, glass and steel.**
+that use in the US in 2012) and most drinkware. Regulators have since
+parted ways. Europe's food-safety agency re-examined the evidence in
+2023 and cut its tolerable daily intake by a factor of 20,000, and the
+EU followed through: since 20 January 2025 BPA is banned from
+food-contact materials altogether — plastics, coatings and can
+linings — with most products given until July 2026 to comply and a few
+categories (some food cans, professional equipment) until 2028. The US
+FDA has not followed; its stated position is still that BPA is safe at
+the levels found in food. The honest sequel either way: some
+"BPA-free" products simply switched to cousin molecules (BPS, BPF)
+with similar question marks — the EU rule reaches the hazardous
+cousins too, most markets' rules don't — which is why the durable
+advice is not "buy the sticker" but **prefer polymers that never
+needed bisphenols at all: PP, HDPE, Tritan, glass and steel.**
 
 **Phthalates** are the flexible-PVC plasticizers, restricted in toys
 since 2008 in the US; the practical residue of that story is the
@@ -350,7 +380,7 @@ in the material world. Chapter 4 follows the truck.
 ## Terms you'll hear {#glossary}
 
 - **Migration** — the movement of additives or monomers from plastic into food; driven by heat, fat, acid, time and surface damage.
-- **BPA (bisphenol A)** — a polycarbonate building block with weak hormone-mimicking activity; drove the market shift to PP and Tritan.
+- **BPA (bisphenol A)** — a polycarbonate building block with weak hormone-mimicking activity; drove the market shift to PP and Tritan, and banned from EU food-contact materials since 2025.
 - **BPS / BPF** — BPA's substitute cousins in some "BPA-free" products; chemically similar, similarly questioned.
 - **Phthalates** — plasticizers that make PVC flexible; restricted in toys, still common in vinyl goods.
 - **Tritan** — a bisphenol-free copolyester; the standard premium drinkware plastic.
@@ -363,13 +393,15 @@ in the material world. Chapter 4 follows the truck.
 ## References {#references}
 
 1. US FDA, [Questions & Answers on Bisphenol A (BPA)](https://www.fda.gov/food/food-additives-petitions/bisphenol-bpa) — the regulator's current position and the 2012 baby-bottle action.
-2. US CPSC, [Phthalates business guidance](https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Phthalates-Information) — the toy restrictions and what they cover.
-3. FDA, [Melamine in tableware — safety and use guidance](https://www.fda.gov/food/chemical-contaminants-food/melamine) — the migration testing behind the no-microwave rule.
-4. Harvard Health Publishing, [Is plastic a threat to your health?](https://www.health.harvard.edu/staying-healthy/is-plastic-a-threat-to-your-health) — a sober clinical read on migration, BPA and practical kitchen rules.
-5. Mayo Clinic, [What is BPA, and what are the concerns about BPA?](https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/expert-answers/bpa/faq-20058331) — short, measured, frequently updated.
-6. NSF International, [Certified product listings](https://info.nsf.org/Certified/Food/) — look up whether that cutting board's mark is real.
+2. European Union, [Commission Regulation (EU) 2024/3190](https://eur-lex.europa.eu/eli/reg/2024/3190/oj) — the ban on BPA and other hazardous bisphenols in food-contact materials, with its reasoning and transition dates.
+3. US CPSC, [Phthalates business guidance](https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Phthalates-Information) — the toy restrictions and what they cover.
+4. FDA, [Melamine in tableware — safety and use guidance](https://www.fda.gov/food/chemical-contaminants-food/melamine) — the migration testing behind the no-microwave rule.
+5. Harvard Health Publishing, [Is plastic a threat to your health?](https://www.health.harvard.edu/staying-healthy/is-plastic-a-threat-to-your-health) — a sober clinical read on migration, BPA and practical kitchen rules.
+6. Mayo Clinic, [What is BPA, and what are the concerns about BPA?](https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/expert-answers/bpa/faq-20058331) — short, measured, frequently updated.
+7. NSF, [nsf.org](https://www.nsf.org) — the certifier behind the mark; its certified-product listings let you check whether that cutting board's mark is real.
 {: .references}
 
-*Links accessed September 2026. This chapter describes materials, not
+*Links checked December 2026. This chapter describes materials, not
 medical advice; product categories reflect the US market and change
-faster than chemistry does.*
+faster than chemistry does. Photographs are from Wikimedia Commons
+under the licenses noted in their captions.*
