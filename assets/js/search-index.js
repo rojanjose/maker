@@ -1298,5 +1298,17 @@ window.MM_SEARCH_INDEX = [
     url: "sections/terrariums.html",
     section: "Section",
     keywords: "terrarium terrariums closed open jar moss plants succulents substrate drainage glass vivarium section coming soon"
+  },
+  {
+    title: "Bread & Pizza — Section Front",
+    url: "sections/bread.html",
+    section: "Section",
+    keywords: "bread baking pizza sourdough yeast flour dough loaf baguette brioche naan pita focaccia chapati flatbread section coming soon"
+  },
+  {
+    title: "Gardening — Section Front",
+    url: "sections/gardening.html",
+    section: "Section",
+    keywords: "gardening garden types tropical garden plants palms soil drainage monsoon tools section coming soon"
   }
 ];

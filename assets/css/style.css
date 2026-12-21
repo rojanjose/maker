@@ -99,13 +99,15 @@ a:hover { text-decoration: underline; }
 }
 
 .section-nav {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 1.75rem;
+  /* Inline links in a centered block, so that when the bar has to wrap,
+     text-wrap: balance splits it into even rows instead of leaving one
+     entry alone on the last line. */
+  display: block;
+  text-align: center;
+  text-wrap: balance;
   border-top: 2px solid var(--rule-dark);
   border-bottom: 1px solid var(--rule);
-  padding: 0.55rem 0;
+  padding: 0.4rem 0;
   font-family: var(--sans);
   font-size: 0.8rem;
   font-weight: 600;
@@ -113,6 +115,8 @@ a:hover { text-decoration: underline; }
   text-transform: uppercase;
 }
 
+.section-nav a,
+.section-nav .soon { display: inline-block; margin: 0.15rem 0.6rem; }
 .section-nav a.active { color: var(--accent); }
 .section-nav .soon { color: #b0b0b0; cursor: default; }
 .section-nav .soon:hover { text-decoration: none; }
