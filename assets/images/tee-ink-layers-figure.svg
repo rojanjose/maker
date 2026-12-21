@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 250 1200 350" role="img" aria-label="Diagram of five fabric cross-sections showing where each print method leaves its colour: plastisol ink as a layer on top of the fibres, water-based and DTG ink coating the fibres, a DTF transfer as an ink film over a glue layer, sublimation dye inside the fibres with nothing on the surface, and vinyl as the thickest film on top">
+  <rect width="1200" height="675" fill="#efe9df"/>
+  <g stroke="#1a1a1a" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 1. plastisol: a layer sitting on the fibres -->
+    <rect x="30" y="340" width="200" height="44" rx="8" fill="#a94418"/>
+    <circle cx="58" cy="400" r="24" fill="#ffffff"/>
+    <circle cx="106" cy="400" r="24" fill="#ffffff"/>
+    <circle cx="154" cy="400" r="24" fill="#ffffff"/>
+    <circle cx="202" cy="400" r="24" fill="#ffffff"/>
+    <circle cx="82" cy="442" r="24" fill="#ffffff"/>
+    <circle cx="130" cy="442" r="24" fill="#ffffff"/>
+    <circle cx="178" cy="442" r="24" fill="#ffffff"/>
+    <circle cx="58" cy="484" r="24" fill="#ffffff"/>
+    <circle cx="106" cy="484" r="24" fill="#ffffff"/>
+    <circle cx="154" cy="484" r="24" fill="#ffffff"/>
+    <circle cx="202" cy="484" r="24" fill="#ffffff"/>
+    <!-- 2. water-based and DTG ink: coats the fibres -->
+    <circle cx="293" cy="400" r="24" fill="#a94418"/><circle cx="293" cy="400" r="12" fill="#ffffff" stroke="none"/>
+    <circle cx="341" cy="400" r="24" fill="#a94418"/><circle cx="341" cy="400" r="12" fill="#ffffff" stroke="none"/>
+    <circle cx="389" cy="400" r="24" fill="#a94418"/><circle cx="389" cy="400" r="12" fill="#ffffff" stroke="none"/>
+    <circle cx="437" cy="400" r="24" fill="#a94418"/><circle cx="437" cy="400" r="12" fill="#ffffff" stroke="none"/>
+    <circle cx="317" cy="442" r="24" fill="#a94418"/><circle cx="317" cy="442" r="12" fill="#ffffff" stroke="none"/>
+    <circle cx="365" cy="442" r="24" fill="#a94418"/><circle cx="365" cy="442" r="12" fill="#ffffff" stroke="none"/>
+    <circle cx="413" cy="442" r="24" fill="#a94418"/><circle cx="413" cy="442" r="12" fill="#ffffff" stroke="none"/>
+    <circle cx="293" cy="484" r="24" fill="#ffffff"/>
+    <circle cx="341" cy="484" r="24" fill="#ffffff"/>
+    <circle cx="389" cy="484" r="24" fill="#ffffff"/>
+    <circle cx="437" cy="484" r="24" fill="#ffffff"/>
+    <!-- 3. DTF: ink film over a glue layer -->
+    <rect x="500" y="362" width="200" height="22" fill="#c9dbe4"/>
+    <rect x="500" y="340" width="200" height="22" fill="#a94418"/>
+    <circle cx="528" cy="400" r="24" fill="#ffffff"/>
+    <circle cx="576" cy="400" r="24" fill="#ffffff"/>
+    <circle cx="624" cy="400" r="24" fill="#ffffff"/>
+    <circle cx="672" cy="400" r="24" fill="#ffffff"/>
+    <circle cx="552" cy="442" r="24" fill="#ffffff"/>
+    <circle cx="600" cy="442" r="24" fill="#ffffff"/>
+    <circle cx="648" cy="442" r="24" fill="#ffffff"/>
+    <circle cx="528" cy="484" r="24" fill="#ffffff"/>
+    <circle cx="576" cy="484" r="24" fill="#ffffff"/>
+    <circle cx="624" cy="484" r="24" fill="#ffffff"/>
+    <circle cx="672" cy="484" r="24" fill="#ffffff"/>
+    <!-- 4. sublimation: dye inside the fibres, nothing on top -->
+    <circle cx="763" cy="400" r="24" fill="#a94418"/>
+    <circle cx="811" cy="400" r="24" fill="#a94418"/>
+    <circle cx="859" cy="400" r="24" fill="#a94418"/>
+    <circle cx="907" cy="400" r="24" fill="#a94418"/>
+    <circle cx="787" cy="442" r="24" fill="#a94418"/>
+    <circle cx="835" cy="442" r="24" fill="#a94418"/>
+    <circle cx="883" cy="442" r="24" fill="#a94418"/>
+    <circle cx="763" cy="484" r="24" fill="#ffffff"/>
+    <circle cx="811" cy="484" r="24" fill="#ffffff"/>
+    <circle cx="859" cy="484" r="24" fill="#ffffff"/>
+    <circle cx="907" cy="484" r="24" fill="#ffffff"/>
+    <!-- 5. vinyl: the thickest film -->
+    <rect x="970" y="372" width="200" height="12" fill="#c9dbe4"/>
+    <rect x="970" y="318" width="200" height="54" fill="#a94418"/>
+    <circle cx="998" cy="400" r="24" fill="#ffffff"/>
+    <circle cx="1046" cy="400" r="24" fill="#ffffff"/>
+    <circle cx="1094" cy="400" r="24" fill="#ffffff"/>
+    <circle cx="1142" cy="400" r="24" fill="#ffffff"/>
+    <circle cx="1022" cy="442" r="24" fill="#ffffff"/>
+    <circle cx="1070" cy="442" r="24" fill="#ffffff"/>
+    <circle cx="1118" cy="442" r="24" fill="#ffffff"/>
+    <circle cx="998" cy="484" r="24" fill="#ffffff"/>
+    <circle cx="1046" cy="484" r="24" fill="#ffffff"/>
+    <circle cx="1094" cy="484" r="24" fill="#ffffff"/>
+    <circle cx="1142" cy="484" r="24" fill="#ffffff"/>
+    <!-- baselines -->
+    <g stroke-width="6">
+      <path d="M30 540 H230"/><path d="M265 540 H465"/><path d="M500 540 H700"/><path d="M735 540 H935"/><path d="M970 540 H1170"/>
+    </g>
+  </g>
+</svg>

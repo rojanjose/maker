@@ -8,10 +8,11 @@ section_url: /sections/printed-tees.html
 subhead: The blank is half the product. Before you pick a design or a printing method, you need to understand what a shirt is made of — because fabric decides how a tee feels, what it costs, how it survives the wash, and which printing methods are even possible.
 author: rojan.dev
 published: 2026-08-01
-hero: /assets/images/tee-fabric-hero.svg
-hero_alt: Illustration of a printed tee with fabric swatches and a magnified view of knit loops
-hero_caption: Fiber, weight and knit — every blank on the market is a point in this three-axis space.
-hero_credit: "Illustration: Makers Manual"
+updated: 2026-12-20
+hero: /assets/images/tee-blanks-hero.jpg
+hero_alt: "Stacks of folded plain T-shirts in a dozen colours on the shelves of a clothing shop"
+hero_caption: "Plain tees, folded by colour in a clothing shop. Each one is a point on three axes — fiber, weight and knit — and the spec sheet tells you which."
+hero_credit: 'Photo: <a href="https://commons.wikimedia.org/wiki/File:HK_SKD_TKO_%E5%B0%87%E8%BB%8D%E6%BE%B3_Tseung_Kwan_O_%E5%9D%91%E5%8F%A3_Hang_Hau_%E9%80%A3%E7%90%86%E8%A1%97%E5%95%86%E5%A0%B4_The_Lane_mall_shop_Baleno_Clothing_Store_July_2021_SS2_01.jpg">Hiqwm Wreop Uis</a> / Wikimedia Commons (CC BY-SA 4.0, cropped)'
 ---
 
 ## Why the blank is half the product {#why-blanks}
@@ -37,8 +38,8 @@ mistake. We'll come back to that in [the compatibility section](#printing).
 ## Fibers: cotton, polyester and the blends between {#fibers}
 
 <figure>
-  <img src="../assets/images/tee-yarn.svg" alt="Illustration comparing smooth ring-spun yarn with fuzzy open-end yarn">
-  <figcaption>Ring-spun yarn is twisted smooth and fine; open-end yarn is wrapped and fuzzy. The difference is what your fingers read as "soft." <span class="credit">Illustration: Makers Manual</span></figcaption>
+  <img src="../assets/images/tee-raw-cotton-yarn.jpg" alt="Loose raw cotton fiber lying beside bobbins and cones of white spun cotton yarn">
+  <figcaption>Raw cotton fiber and the yarn spun from it. How that spinning is done — ring-spun or open-end — is what your fingers read as "soft." <span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_7826_Raw_cotton.jpg">CSIRO</a> / Wikimedia Commons (CC BY 3.0)</span></figcaption>
 </figure>
 
 **Cotton** is the default for printed tees, but "100% cotton" tells you
@@ -143,6 +144,11 @@ building, not the biggest number.*
 
 ## Yarn count: the quality tell {#yarn}
 
+<figure>
+  <img src="../assets/images/tee-ring-spinning.jpg" alt="Close-up of a row of spindles on a ring-spinning frame, each winding white yarn onto a bobbin">
+  <figcaption>Spindles on a ring-spinning frame in a Catalan textile museum. Each one twists the fiber and draws it out into yarn; the finer the yarn, the higher its singles number. <span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Catalonia_Terrassa_mNATEC_ContinuaDeFilar_Detall02.jpg">Friviere</a> / Wikimedia Commons (CC BY 3.0)</span></figcaption>
+</figure>
+
 Buried further down the spec sheet is a number written like **30/1**,
 **32/1** or **40/1** — the yarn count, or "singles." It measures how fine
 the yarn is, and the rule is simple: **a higher number means finer yarn,
@@ -155,6 +161,11 @@ before ordering, make it this one: singles count is among the best single
 predictors of perceived quality.
 
 ## Knits: jersey and its cousins {#knit}
+
+<figure>
+  <img src="../assets/images/tee-jersey-knit.jpg" alt="Two microscope views of the same cotton jersey knit: neat vertical columns of stitches on the left, rows of interlocking loops on the right">
+  <figcaption>Cotton jersey under a microscope. The face (left) shows smooth columns of stitches; the back (right) shows the loops. Every T-shirt you own is built this way. <span class="credit">Photos: <a href="https://commons.wikimedia.org/wiki/File:Gestrick_links-rechts_rechte_Seite.jpeg">Ikiwaner</a> (<a href="https://commons.wikimedia.org/wiki/File:Gestrick_links-rechts_linke_Seite.jpeg">back</a>) / Wikimedia Commons (CC BY-SA 3.0, combined)</span></figcaption>
+</figure>
 
 Virtually every t-shirt is a **jersey** knit — a standard single knit with
 a smooth face and a looped back. The variations are what you'll see on
@@ -192,8 +203,8 @@ it ages. Four details separate a retail-quality blank from a giveaway shirt:
 ## The fabric decides how you can print {#printing}
 
 <figure>
-  <img src="../assets/images/tee-print-methods.svg" alt="Illustration of a screen-printing frame and squeegee above a t-shirt">
-  <figcaption>Screen printing pushes ink through a stencil. Every other method is a different way of bonding pigment to fiber — and each has fabric opinions. <span class="credit">Illustration: Makers Manual</span></figcaption>
+  <img src="../assets/images/tee-screen-row.jpg" alt="A row of screen-printing frames with blue borders laid over shirts on a long table">
+  <figcaption>Screens set up for printing shirts at a maker fair. Screen printing pushes ink through a stencil. Every other method is a different way of bonding colour to fiber, and each has fabric opinions. <span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Maker_Faire_2008_San_Mateo_246.JPG">ShakataGaNai</a> / Wikimedia Commons (CC BY 3.0)</span></figcaption>
 </figure>
 
 This is the section that most affects business decisions. Printing methods
@@ -243,6 +254,7 @@ Read that table backwards, too: if you've fallen in love with a tri-blend
 blank, you've quietly ruled out clean DTG; if your designs need brilliant
 all-over color, sublimation has just dictated a white polyester shirt. Blank
 and method are one decision wearing two hats.
+[Chapter 2](tee-print-methods.html) takes the methods one at a time.
 
 ## Dye migration: the classic beginner trap {#dye-migration}
 
@@ -314,9 +326,10 @@ shortlist you've verified with your own hands.
 
 ---
 
-**Next in this section:** with a blank chosen, Chapter 2 picks the printing
-method — screen, DTG, DTF or sublimation, and when each one wins. *Coming
-soon.*
+**Next in this section:** with a blank chosen,
+[Chapter 2](tee-print-methods.html) picks the printing method — screen,
+DTG, DTF or sublimation, and when each one wins — and
+[Chapter 3](tee-startup-equipment.html) builds the bench to do it on.
 
 ## Terms you'll hear {#glossary}
 
@@ -344,4 +357,5 @@ soon.*
 
 *Links accessed August 2026. Blank specs change between production runs —
 verify weights and fabric content against the manufacturer pages above
-before a large order.*
+before a large order. Photographs added December 2026; they are from
+Wikimedia Commons under the licenses noted in their captions.*

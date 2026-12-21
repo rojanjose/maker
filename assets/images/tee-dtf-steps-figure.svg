@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 105 1200 410" role="img" aria-label="Diagram of direct-to-film printing in four steps: a printer puts the design on clear film, adhesive powder is dusted on and sticks to the wet ink, heat melts the powder, and the transfer is pressed onto a shirt and the film peeled away">
+  <rect width="1200" height="675" fill="#efe9df"/>
+  <g stroke="#1a1a1a" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 1. print onto film -->
+    <rect x="40" y="270" width="220" height="160" rx="6" fill="#c9dbe4"/>
+    <circle cx="150" cy="350" r="48" fill="#a94418"/>
+    <!-- printer rail and head -->
+    <path d="M30 196 H270" stroke-width="6"/>
+    <rect x="112" y="170" width="76" height="52" rx="6" fill="#ffffff"/>
+    <g stroke-width="5"><path d="M132 236 V250"/><path d="M150 236 V250"/><path d="M168 236 V250"/></g>
+    <!-- 2. powder -->
+    <rect x="340" y="270" width="220" height="160" rx="6" fill="#c9dbe4"/>
+    <circle cx="450" cy="350" r="48" fill="#a94418"/>
+    <!-- adhesive powder falling and sticking to the ink -->
+    <circle cx="437" cy="169" r="5" fill="#1a1a1a" stroke="none"/><circle cx="456" cy="233" r="5" fill="#1a1a1a" stroke="none"/><circle cx="367" cy="159" r="5" fill="#1a1a1a" stroke="none"/><circle cx="492" cy="162" r="5" fill="#1a1a1a" stroke="none"/><circle cx="448" cy="224" r="5" fill="#1a1a1a" stroke="none"/><circle cx="369" cy="214" r="5" fill="#1a1a1a" stroke="none"/><circle cx="409" cy="154" r="5" fill="#1a1a1a" stroke="none"/><circle cx="377" cy="205" r="5" fill="#1a1a1a" stroke="none"/><circle cx="462" cy="158" r="5" fill="#1a1a1a" stroke="none"/><circle cx="416" cy="161" r="5" fill="#1a1a1a" stroke="none"/><circle cx="496" cy="204" r="5" fill="#1a1a1a" stroke="none"/><circle cx="370" cy="255" r="5" fill="#1a1a1a" stroke="none"/><circle cx="499" cy="165" r="5" fill="#1a1a1a" stroke="none"/><circle cx="412" cy="230" r="5" fill="#1a1a1a" stroke="none"/><circle cx="515" cy="224" r="5" fill="#1a1a1a" stroke="none"/><circle cx="370" cy="223" r="5" fill="#1a1a1a" stroke="none"/><circle cx="504" cy="200" r="5" fill="#1a1a1a" stroke="none"/><circle cx="367" cy="178" r="5" fill="#1a1a1a" stroke="none"/><circle cx="366" cy="221" r="5" fill="#1a1a1a" stroke="none"/><circle cx="389" cy="187" r="5" fill="#1a1a1a" stroke="none"/><circle cx="462" cy="168" r="5" fill="#1a1a1a" stroke="none"/><circle cx="493" cy="165" r="5" fill="#1a1a1a" stroke="none"/><circle cx="424" cy="332" r="5" fill="#f6efe2" stroke="none"/><circle cx="444" cy="322" r="5" fill="#f6efe2" stroke="none"/><circle cx="468" cy="330" r="5" fill="#f6efe2" stroke="none"/><circle cx="480" cy="352" r="5" fill="#f6efe2" stroke="none"/><circle cx="420" cy="356" r="5" fill="#f6efe2" stroke="none"/><circle cx="440" cy="346" r="5" fill="#f6efe2" stroke="none"/><circle cx="460" cy="356" r="5" fill="#f6efe2" stroke="none"/><circle cx="432" cy="374" r="5" fill="#f6efe2" stroke="none"/><circle cx="456" cy="378" r="5" fill="#f6efe2" stroke="none"/><circle cx="474" cy="372" r="5" fill="#f6efe2" stroke="none"/>
+    <!-- 3. melt -->
+    <rect x="640" y="270" width="220" height="160" rx="6" fill="#c9dbe4"/>
+    <circle cx="750" cy="350" r="48" fill="#a94418"/>
+    <circle cx="750" cy="350" r="38" fill="none" stroke="#f6efe2" stroke-width="6"/>
+    <!-- heat melts the powder -->
+    <path d="M690 250 q -16 -18 0 -36 q 16 -18 0 -36 q -16 -18 0 -36" stroke="#a94418" stroke-width="8"/><path d="M750 250 q -16 -18 0 -36 q 16 -18 0 -36 q -16 -18 0 -36" stroke="#a94418" stroke-width="8"/><path d="M810 250 q -16 -18 0 -36 q 16 -18 0 -36 q -16 -18 0 -36" stroke="#a94418" stroke-width="8"/>
+    <!-- pressed onto the shirt; the film peels away -->
+    <path d="M1016 250 L926 278 L950 322 L980 308 L980 460 L1120 460 L1120 308 L1150 322 L1174 278 L1084 250 A 34 11 0 0 1 1016 250 Z" fill="#ffffff"/>
+    <path d="M1016 250 a 34 11 0 0 0 68 0"/>
+    <circle cx="1050" cy="368" r="36" fill="#a94418"/>
+    <g transform="translate(1108 184) rotate(-24)">
+      <rect x="-56" y="-44" width="112" height="88" rx="6" fill="#c9dbe4"/>
+    </g>
+    <path d="M1080 320 Q1120 290 1134 258" stroke="#a94418" stroke-width="8"/>
+    <path d="M1116 266 L1136 252 L1146 276" stroke="#a94418" stroke-width="8"/>
+    <path d="M284 328 L318 350 L284 372 Z" fill="#1a1a1a" stroke="none"/><path d="M584 328 L618 350 L584 372 Z" fill="#1a1a1a" stroke="none"/><path d="M884 328 L918 350 L884 372 Z" fill="#1a1a1a" stroke="none"/>
+  </g>
+</svg>

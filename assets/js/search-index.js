@@ -226,6 +226,156 @@ window.MM_SEARCH_INDEX = [
     keywords: "glossary blank ring-spun combed singles gsm slub tubular dye migration underbase hand-feel"
   },
   {
+    title: "Screen, DTG, DTF or Sublimation: Choosing Your Print Method",
+    url: "guides/tee-print-methods.html",
+    section: "Printed Tees · Chapter 2",
+    keywords: "t-shirt print method screen printing dtg dtf sublimation vinyl htv compare which printing method tee shirts"
+  },
+  {
+    title: "Screen Printing: How It Works, Inks and Mesh",
+    url: "guides/tee-print-methods.html#screen",
+    section: "Printed Tees · In the guide",
+    keywords: "screen printing silkscreen squeegee emulsion plastisol water-based discharge mesh count underbase flash halftone simulated process"
+  },
+  {
+    title: "DTG: Direct-to-Garment Printing",
+    url: "guides/tee-print-methods.html#dtg",
+    section: "Printed Tees · In the guide",
+    keywords: "dtg direct to garment inkjet pretreatment white ink cotton one-off print on demand"
+  },
+  {
+    title: "DTF: Direct-to-Film Transfers",
+    url: "guides/tee-print-methods.html#dtf",
+    section: "Printed Tees · In the guide",
+    keywords: "dtf direct to film transfer gang sheet adhesive powder pet film press peel any fabric"
+  },
+  {
+    title: "Sublimation: Dye Inside the Fiber",
+    url: "guides/tee-print-methods.html#sublimation",
+    section: "Printed Tees · In the guide",
+    keywords: "sublimation dye polyester white shirts all-over print sportswear no hand feel"
+  },
+  {
+    title: "Vinyl (HTV) and Screen-Printed Transfers",
+    url: "guides/tee-print-methods.html#htv",
+    section: "Printed Tees · In the guide",
+    keywords: "htv heat transfer vinyl weeding names numbers plastisol transfers white toner flock glitter"
+  },
+  {
+    title: "Print Methods Compared, Side by Side",
+    url: "guides/tee-print-methods.html#compare",
+    section: "Printed Tees · In the guide",
+    keywords: "comparison table print methods fabrics colours feel hand cost where the ink sits cross-section"
+  },
+  {
+    title: "Cost per Shirt: How Run Size Decides",
+    url: "guides/tee-print-methods.html#cost",
+    section: "Printed Tees · In the guide",
+    keywords: "cost per shirt price run size quantity setup fee screen charge dtf gang sheet price 24 72 144 500 crossover print on demand printful printify"
+  },
+  {
+    title: "Matching the Method to the Artwork",
+    url: "guides/tee-print-methods.html#artwork",
+    section: "Printed Tees · In the guide",
+    keywords: "artwork design photo gradient one colour logo all-over vintage soft print which method"
+  },
+  {
+    title: "Outsourcing: Print-on-Demand, Transfers by Mail, Contract Printers",
+    url: "guides/tee-print-methods.html#outsource",
+    section: "Printed Tees · In the guide",
+    keywords: "outsource print on demand pod contract screen printer mail-order transfers ninja transfers transfer express"
+  },
+  {
+    title: "Which Print Method Should You Choose?",
+    url: "guides/tee-print-methods.html#choose",
+    section: "Printed Tees · In the guide",
+    keywords: "choose decide method markets custom orders teams catalogue startup"
+  },
+  {
+    title: "Glossary: Print Method Terms",
+    url: "guides/tee-print-methods.html#glossary",
+    section: "Printed Tees · In the guide",
+    keywords: "glossary screen emulsion squeegee mesh registration plastisol discharge underbase flash cure halftone pretreatment gang sheet weeding peel pod"
+  },
+  {
+    title: "The Startup Bench: Equipment for Your First Hundred Shirts",
+    url: "guides/tee-startup-equipment.html",
+    section: "Printed Tees · Chapter 3",
+    keywords: "t-shirt printing equipment startup bench heat press vinyl cutter sublimation printer screen printing kit dtg dtf printer prices what to buy"
+  },
+  {
+    title: "Heat Presses: Clamshell, Swing-Away, Draw — and Prices",
+    url: "guides/tee-startup-equipment.html#heat-press",
+    section: "Printed Tees · In the guide",
+    keywords: "heat press clamshell swing-away draw 15x15 16x20 hotronix geo knight cricut easypress autopress vevor price auto-open"
+  },
+  {
+    title: "Bench One: A Heat Press and Mail-Order Transfers",
+    url: "guides/tee-startup-equipment.html#transfer-bench",
+    section: "Printed Tees · In the guide",
+    keywords: "transfers bench dtf gang sheet press settings peel cover sheet how to press a transfer"
+  },
+  {
+    title: "Bench Two: Vinyl Cutters",
+    url: "guides/tee-startup-equipment.html#vinyl-bench",
+    section: "Printed Tees · In the guide",
+    keywords: "vinyl cutter cricut explore maker venture silhouette cameo siser juliet romeo roland gs2-24 graphtec easyweed price"
+  },
+  {
+    title: "Bench Three: Sublimation Printers",
+    url: "guides/tee-startup-equipment.html#sublimation-bench",
+    section: "Printed Tees · In the guide",
+    keywords: "sublimation printer sawgrass sg500 sg1000 epson f170 f370 f570 ecotank conversion page size price"
+  },
+  {
+    title: "Bench Four: Screen Printing at Home",
+    url: "guides/tee-startup-equipment.html#screen-bench",
+    section: "Printed Tees · In the guide",
+    keywords: "screen printing kit press riley hopkins vastex exposure unit flash dryer conveyor dryer screens emulsion speedball ryonet price"
+  },
+  {
+    title: "DTG and DTF Printers: What Owning One Takes",
+    url: "guides/tee-startup-equipment.html#printers",
+    section: "Printed Tees · In the guide",
+    keywords: "dtg printer dtf printer epson f1070 f2270 g6070 brother gtxpro roland by2-20 ty-300 mimaki procolored price white ink maintenance payback"
+  },
+  {
+    title: "Curing Temperatures and Times",
+    url: "guides/tee-startup-equipment.html#curing",
+    section: "Printed Tees · In the guide",
+    keywords: "cure curing temperature time plastisol 320 low cure water-based dtg dtf sublimation htv settings stretch test"
+  },
+  {
+    title: "The Sample Run: Your First Ten Shirts",
+    url: "guides/tee-startup-equipment.html#workflow",
+    section: "Printed Tees · In the guide",
+    keywords: "sample run workflow artwork proof placement settings card wash test first shirts"
+  },
+  {
+    title: "What to Make Yourself and What to Buy In",
+    url: "guides/tee-startup-equipment.html#outsource",
+    section: "Printed Tees · In the guide",
+    keywords: "make or buy outsource contract printer print on demand transfers"
+  },
+  {
+    title: "When Upgrading Equipment Pays",
+    url: "guides/tee-startup-equipment.html#upgrade",
+    section: "Printed Tees · In the guide",
+    keywords: "upgrade payback when to buy printer conveyor dryer better press"
+  },
+  {
+    title: "Space, Power and Safety for a Print Bench",
+    url: "guides/tee-startup-equipment.html#safety",
+    section: "Printed Tees · In the guide",
+    keywords: "power circuit amps watts 240 volts ventilation fumes dtf powder burns washout drain safety"
+  },
+  {
+    title: "Glossary: Print Equipment Terms",
+    url: "guides/tee-startup-equipment.html#glossary",
+    section: "Printed Tees · In the guide",
+    keywords: "glossary platen clamshell swing-away draw station exposure unit scoop coater flash conveyor reclaiming pretreatment powder shaker"
+  },
+  {
     title: "Home Canning, Explained: Water Bath, Pressure and the Acidity Line Between Them",
     url: "guides/canning-explained.html",
     section: "Home Canning · Chapter 1",
@@ -889,7 +1039,7 @@ window.MM_SEARCH_INDEX = [
     title: "Printed Tee Shirts — Section Front",
     url: "sections/printed-tees.html",
     section: "Section",
-    keywords: "printed tees t-shirts tee shirts section all guides apparel printing"
+    keywords: "printed tees t-shirts tee shirts section all guides apparel printing fabrics print methods equipment"
   },
   {
     title: "Home Canning — Section Front",
