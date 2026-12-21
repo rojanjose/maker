@@ -10,8 +10,8 @@ author: rojan.dev
 published: 2026-08-01
 updated: 2026-12-20
 hero: /assets/images/tee-blanks-hero.jpg
-hero_alt: "Stacks of folded plain T-shirts in a dozen colours on the shelves of a clothing shop"
-hero_caption: "Plain tees, folded by colour in a clothing shop. Each one is a point on three axes — fiber, weight and knit — and the spec sheet tells you which."
+hero_alt: "Stacks of folded plain T-shirts in a dozen colors on the shelves of a clothing shop"
+hero_caption: "Plain tees, folded by color in a clothing shop. Each one is a point on three axes — fiber, weight and knit — and the spec sheet tells you which."
 hero_credit: 'Photo: <a href="https://commons.wikimedia.org/wiki/File:HK_SKD_TKO_%E5%B0%87%E8%BB%8D%E6%BE%B3_Tseung_Kwan_O_%E5%9D%91%E5%8F%A3_Hang_Hau_%E9%80%A3%E7%90%86%E8%A1%97%E5%95%86%E5%A0%B4_The_Lane_mall_shop_Baleno_Clothing_Store_July_2021_SS2_01.jpg">Hiqwm Wreop Uis</a> / Wikimedia Commons (CC BY-SA 4.0, cropped)'
 ---
 
@@ -204,7 +204,7 @@ it ages. Four details separate a retail-quality blank from a giveaway shirt:
 
 <figure>
   <img src="../assets/images/tee-screen-row.jpg" alt="A row of screen-printing frames with blue borders laid over shirts on a long table">
-  <figcaption>Screens set up for printing shirts at a maker fair. Screen printing pushes ink through a stencil. Every other method is a different way of bonding colour to fiber, and each has fabric opinions. <span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Maker_Faire_2008_San_Mateo_246.JPG">ShakataGaNai</a> / Wikimedia Commons (CC BY 3.0)</span></figcaption>
+  <figcaption>Screens set up for printing shirts at a maker fair. Screen printing pushes ink through a stencil. Every other method is a different way of bonding color to fiber, and each has fabric opinions. <span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Maker_Faire_2008_San_Mateo_246.JPG">ShakataGaNai</a> / Wikimedia Commons (CC BY 3.0)</span></figcaption>
 </figure>
 
 This is the section that most affects business decisions. Printing methods

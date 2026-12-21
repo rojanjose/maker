@@ -265,7 +265,7 @@ window.MM_SEARCH_INDEX = [
     title: "Print Methods Compared, Side by Side",
     url: "guides/tee-print-methods.html#compare",
     section: "Printed Tees · In the guide",
-    keywords: "comparison table print methods fabrics colours feel hand cost where the ink sits cross-section"
+    keywords: "comparison table print methods fabrics colors feel hand cost where the ink sits cross-section"
   },
   {
     title: "Cost per Shirt: How Run Size Decides",
@@ -277,7 +277,7 @@ window.MM_SEARCH_INDEX = [
     title: "Matching the Method to the Artwork",
     url: "guides/tee-print-methods.html#artwork",
     section: "Printed Tees · In the guide",
-    keywords: "artwork design photo gradient one colour logo all-over vintage soft print which method"
+    keywords: "artwork design photo gradient one color logo all-over vintage soft print which method"
   },
   {
     title: "Outsourcing: Print-on-Demand, Transfers by Mail, Contract Printers",
@@ -289,7 +289,7 @@ window.MM_SEARCH_INDEX = [
     title: "Which Print Method Should You Choose?",
     url: "guides/tee-print-methods.html#choose",
     section: "Printed Tees · In the guide",
-    keywords: "choose decide method markets custom orders teams catalogue startup"
+    keywords: "choose decide method markets custom orders teams catalog startup"
   },
   {
     title: "Glossary: Print Method Terms",
@@ -1280,5 +1280,23 @@ window.MM_SEARCH_INDEX = [
     url: "sections/cnc-machines.html",
     section: "Section",
     keywords: "cnc section all guides cnc machines routers mills lathes cutters buyer's guide"
+  },
+  {
+    title: "Painting & Canvas — Section Front",
+    url: "sections/painting.html",
+    section: "Section",
+    keywords: "painting canvas art paints acrylic oil watercolor gouache brushes mixed media texture section coming soon"
+  },
+  {
+    title: "Sculpture in Wire and Plaster — Section Front",
+    url: "sections/sculpture.html",
+    section: "Section",
+    keywords: "sculpture art wire mesh armature plaster gypsum papier-mache paper clay models section coming soon"
+  },
+  {
+    title: "Terrariums — Section Front",
+    url: "sections/terrariums.html",
+    section: "Section",
+    keywords: "terrarium terrariums closed open jar moss plants succulents substrate drainage glass vivarium section coming soon"
   }
 ];

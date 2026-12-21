@@ -50,31 +50,31 @@ waiting for. Each builds on the same first machine.
       <tr>
         <td><strong>1. Transfers</strong></td>
         <td>A heat press</td>
-        <td>Full-colour prints on any shirt, from transfers you order</td>
+        <td>Full-color prints on any shirt, from transfers you order</td>
         <td>$150–$1,500</td>
       </tr>
       <tr>
         <td><strong>2. Vinyl</strong></td>
         <td>A press and a cutter</td>
-        <td>Names, numbers and one-colour designs</td>
+        <td>Names, numbers and one-color designs</td>
         <td>$350–$2,000</td>
       </tr>
       <tr>
         <td><strong>3. Sublimation</strong></td>
         <td>A press and a sublimation printer</td>
-        <td>Full colour on white polyester</td>
+        <td>Full color on white polyester</td>
         <td>$550–$2,500</td>
       </tr>
       <tr>
         <td><strong>4. Screen printing</strong></td>
         <td>A press for screens, an exposure unit, a flash dryer, screens and ink</td>
-        <td>Bold spot-colour prints in quantity</td>
+        <td>Bold spot-color prints in quantity</td>
         <td>About $1,400–$2,000; $2,400 more for a conveyor dryer</td>
       </tr>
       <tr>
         <td><strong>5. A DTG or DTF printer</strong></td>
         <td>The printer and its support gear</td>
-        <td>Your own full-colour prints</td>
+        <td>Your own full-color prints</td>
         <td>$2,700 to well over $15,000</td>
       </tr>
     </tbody>
@@ -120,7 +120,7 @@ Beyond size, these are the things to check:
   presses, and a transfer that doesn't reach temperature at one corner
   peels at that corner.
 - **A temperature reading you have checked** against a thermometer, at
-  the centre and the corners.
+  the center and the corners.
 - **Pressure you can set and repeat**, by a knob or a readout.
 - **Auto-open.** The press pops open when the timer ends, so a phone call
   doesn't scorch a shirt.
@@ -207,7 +207,7 @@ evenness, durability and how many years of warranty stand behind it.
 
 This is the bench most new shops should start with. You own the press.
 Someone else owns the printer, and mails you finished transfers:
-full-colour DTF gang sheets, or screen-printed transfers for one-colour
+full-color DTF gang sheets, or screen-printed transfers for one-color
 designs. [Chapter 2](tee-print-methods.html#cost) has current prices for
 both.
 
@@ -243,7 +243,7 @@ design. And you can't fix a spelling mistake this afternoon.
 </figure>
 
 A vinyl cutter is a small plotter with a blade where the pen would be. It
-makes names, numbers and one-colour designs on the spot, with no supplier
+makes names, numbers and one-color designs on the spot, with no supplier
 and no waiting. It is the cheapest way to make something in-house.
 
 <div class="table-scroll">
@@ -373,7 +373,7 @@ look at the 13 × 19 inch class.
 
 You will also need sublimation paper, heat tape, plain paper to protect
 the press from stray dye, and a press that reaches 400 °F. And you need
-polyester blanks in white or light colours;
+polyester blanks in white or light colors;
 [Chapter 2](tee-print-methods.html#sublimation) explains why nothing else
 works.
 
@@ -386,8 +386,8 @@ that isn't its own.
 ## Bench four: screen printing at home {#screen-bench}
 
 <figure>
-  <img src="../assets/images/tee-hand-press.jpg" alt="Hands pulling a squeegee through red ink across an aluminium-framed screen held to a table by hinge clamps">
-  <figcaption>The simplest press there is: one screen held to a table by hinge clamps, printing one colour. This one was making tote bags and posters for a conference. <span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:OSCAL_2017_silkscreen_printed_materials_28.jpg">Manolis Angelakis</a> / Wikimedia Commons (CC BY 4.0)</span></figcaption>
+  <img src="../assets/images/tee-hand-press.jpg" alt="Hands pulling a squeegee through red ink across an aluminum-framed screen held to a table by hinge clamps">
+  <figcaption>The simplest press there is: one screen held to a table by hinge clamps, printing one color. This one was making tote bags and posters for a conference. <span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:OSCAL_2017_silkscreen_printed_materials_28.jpg">Manolis Angelakis</a> / Wikimedia Commons (CC BY 4.0)</span></figcaption>
 </figure>
 
 Screen printing is the only bench here that is a small workshop, not a
@@ -396,8 +396,8 @@ ink on things. In return it makes the cheapest and toughest prints there
 are, once the run gets long. The stations, in the order a job passes
 through them:
 
-1. **Screens.** An aluminium frame, 20 × 24 inches, with 110 or 156 mesh
-   costs about $36 to $47. You need one per colour, and spares.
+1. **Screens.** An aluminum frame, 20 × 24 inches, with 110 or 156 mesh
+   costs about $36 to $47. You need one per color, and spares.
 2. **Emulsion and a scoop coater**, plus a dark, dust-free place for
    coated screens to dry.
 3. **Film positives.** The artwork, printed in solid black on clear film
@@ -407,13 +407,13 @@ through them:
 5. **A washout area.** A utility sink or tub with a spray hose, for
    rinsing out the stencil and cleaning screens later.
 6. **The press.** It holds the screens and the shirt in line. A
-   single-colour Riley Hopkins 150 is about $275 and the four-colour
-   version about $630. A Vastex V-100 runs from $795 for one colour to
-   $1,737 for four colours and four shirt boards at a dealer.
+   single-color Riley Hopkins 150 is about $275 and the four-color
+   version about $630. A Vastex V-100 runs from $795 for one color to
+   $1,737 for four colors and four shirt boards at a dealer.
 7. **Ink and squeegees.** A quart of white plastisol is about $37, and a
    quart goes a long way.
 8. **A flash dryer.** About $600 for a 16 × 16 inch Riley Flash. It sets
-   the underbase between colours and can cure a small run.
+   the underbase between colors and can cure a small run.
 9. **Cleaning chemicals** for removing ink and stripping the stencil, so
    the screen can be used again.
 
@@ -422,7 +422,7 @@ through them:
   <figcaption>Washing out a freshly exposed screen. Water rinses away the emulsion that the artwork kept soft, and the stencil appears. <span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Washing_out_the_unexposed_portions_of_the_stencil.jpg">Dale Simonson</a> / Wikimedia Commons (CC BY-SA 2.0)</span></figcaption>
 </figure>
 
-Kits bundle the big pieces. Ryonet's Riley Hopkins four-colour kit was
+Kits bundle the big pieces. Ryonet's Riley Hopkins four-color kit was
 listed at about $1,360 for the press, flash dryer and exposure unit, and
 about $2,000 with four screens and the supplies to start printing.
 
@@ -440,7 +440,7 @@ dealer.*
 If you only want to find out whether you enjoy the process, start
 smaller. Speedball's DIY screen-printing kit — a wood-framed screen, a
 squeegee, a small UV lamp, emulsion and two inks — was $86.99 at a craft
-retailer. It has no press, so it prints one colour at a time, by hand
+retailer. It has no press, so it prints one color at a time, by hand
 and by eye.
 
 {% include buy.html q="Speedball DIY screen printing kit" %}
@@ -448,7 +448,7 @@ and by eye.
 ## The printers most shops should wait for {#printers}
 
 <figure>
-  <img src="../assets/images/tee-dtg-printer.jpg" alt="Close-up of a direct-to-garment printer: coloured ink lines feed the print head above a black T-shirt held flat on the platen">
+  <img src="../assets/images/tee-dtg-printer.jpg" alt="Close-up of a direct-to-garment printer: colored ink lines feed the print head above a black T-shirt held flat on the platen">
   <figcaption>Inside a DTG printer. Lines of cyan, magenta, yellow and black ink feed the print head while a black shirt, held flat on its platen, passes underneath. <span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Creative_Salad.jpg">Creative Salad</a> / Wikimedia Commons (CC BY-SA 4.0)</span></figcaption>
 </figure>
 
@@ -614,7 +614,7 @@ Three habits catch most curing problems before a customer does:
 
 - **Check the press, don't trust it.** Measure the plate with a
   thermometer when the press is new and every few months after, at the
-  centre and at each corner.
+  center and at each corner.
 - **Stretch-test plastisol.** Pull a cured print gently. If the ink
   cracks and the cracks stay open, it wasn't cured through. Plastisol
   cures from the top down, so a hot surface doesn't prove the bottom of
@@ -629,7 +629,7 @@ routine. It costs an evening and a few blanks.
 
 1. **Finish the artwork at its real size.** For DTF and DTG, that means a
    PNG at 300 dots per inch on a transparent background. For screens and
-   vinyl, it means vector artwork with each colour separate.
+   vinyl, it means vector artwork with each color separate.
 2. **Proof it on paper.** Print the design at full size on plain paper,
    tape it to a shirt, and look at it in a mirror. A design that looked
    right on screen is often too big or too low. A common starting point
@@ -666,7 +666,7 @@ which part.
         <td>Print-on-demand, or a corner of your next gang sheet</td>
       </tr>
       <tr>
-        <td><strong>Ten to fifty full-colour shirts</strong></td>
+        <td><strong>Ten to fifty full-color shirts</strong></td>
         <td>Mail-order DTF transfers, pressed by you</td>
       </tr>
       <tr>
@@ -674,7 +674,7 @@ which part.
         <td>Your own vinyl cutter</td>
       </tr>
       <tr>
-        <td><strong>A one- or two-colour design you reorder often</strong></td>
+        <td><strong>A one- or two-color design you reorder often</strong></td>
         <td>Screen-printed transfers, pressed to order</td>
       </tr>
       <tr>
@@ -686,7 +686,7 @@ which part.
         <td>Your own sublimation printer</td>
       </tr>
       <tr>
-        <td><strong>All-over prints, embroidery, speciality inks</strong></td>
+        <td><strong>All-over prints, embroidery, specialty inks</strong></td>
         <td>A specialist. Don't equip for the exception.</td>
       </tr>
     </tbody>
@@ -758,7 +758,7 @@ shirts.
 - **Exposure unit** — the light source that hardens emulsion to make a
   screen's stencil.
 - **Scoop coater** — the trough used to spread emulsion on a screen.
-- **Flash dryer** — a heater on a stand that sets ink between colours.
+- **Flash dryer** — a heater on a stand that sets ink between colors.
 - **Conveyor dryer** — a heated tunnel with a belt, for curing prints
   continuously.
 - **Reclaiming** — stripping the stencil from a screen so it can be used
@@ -775,7 +775,7 @@ shirts.
 1. Heat presses: Geo Knight [DK20](https://www.heatpress.com/DK20) and [DK20S](https://www.heatpress.com/DK20S); Hotronix presses at [Transfer Express](https://transferexpress.com/heat-presses); Cricut [EasyPress](https://cricut.com/en-us/heat-presses/cricut-easypress) and [AutoPress](https://cricut.com/en-us/heat-presses/cricut-autopress); [VEVOR clamshell presses](https://www.vevor.com/s/clamshell-tshirt-heat-press).
 2. Cutters and vinyl: [Cricut cutting machines](https://cricut.com/en-us/cutting-machines); [Silhouette Cameo 5](https://www.silhouetteamerica.com/cameo-5); [Roland VersaSTUDIO GS2-24](https://www.rolanddga.com/gs2); dealer listings for the [Siser Juliet](https://www.heatpressnation.com/products/siser-juliet-12-vinyl-cutter), [Siser Romeo](https://www.uscutter.com/siser-romeo-24-vinyl-cutter), [Graphtec CE8000-60](https://www.heatpressnation.com/products/graphtec-ce8000-60-24-desktop-vinyl-cutter) and [Siser EasyWeed rolls](https://expressionsvinyl.com/easyweed-12x5yd-heat-transfer-rolls/).
 3. Sublimation printers: Epson [SureColor F170](https://epson.com/p/C11CJ80201), [F370](https://epson.com/p/C11CM34201) and [F570](https://epson.com/p/SCF570SE); [Sawgrass printers](https://www.sawgrassink.com/printers), with dealer prices from USCutter for the [SG500](https://www.uscutter.com/Sawgrass-Sg500-Virtuoso-Printer-With-Sublijet-Ink-Set) and [SG1000](https://www.uscutter.com/Sawgrass-Sg1000-Printer-With-Sublijet-Inks); Epson, [Why genuine ink](https://epson.com/why-genuine-ink) — the warranty statement on third-party ink.
-4. Screen-printing equipment: Ryonet (ScreenPrinting.com), [Riley Hopkins press comparison chart](https://www.screenprinting.com/pages/riley-hopkins-press-comparison-chart), [Riley Hopkins 150 four-colour kit](https://www.screenprinting.com/products/riley-hopkins-150-4-color-screen-printing-kit), [Baselayr X1620 exposure unit](https://www.screenprinting.com/products/baselayr-x1620-led-exposure-unit) and [RileyCure table-top dryer manual](https://cdn.shopify.com/s/files/1/2636/4748/files/RH_Riley-Table-Top_062024-E.pdf); Vastex [V-100 press](https://www.screenprintsupplies.com/products/equip/manual/vastex-v100/) and [D-100 dryer](https://www.screenprintsupplies.com/products/equip/dryers/vastex-d100/) at a dealer; [Atlas Screen Supply](https://www.atlasscreensupply.com/aluminum-frame-20-x-24-110-white-mesh.htm) for screen prices; the [Speedball DIY kit](https://www.hobbylobby.com/crafts-hobbies/fabric-paint-markers-dyes/screen-printing-sublimation/speedball-diy-screen-printing-kit/p/81212037) at a retailer.
+4. Screen-printing equipment: Ryonet (ScreenPrinting.com), [Riley Hopkins press comparison chart](https://www.screenprinting.com/pages/riley-hopkins-press-comparison-chart), [Riley Hopkins 150 four-color kit](https://www.screenprinting.com/products/riley-hopkins-150-4-color-screen-printing-kit), [Baselayr X1620 exposure unit](https://www.screenprinting.com/products/baselayr-x1620-led-exposure-unit) and [RileyCure table-top dryer manual](https://cdn.shopify.com/s/files/1/2636/4748/files/RH_Riley-Table-Top_062024-E.pdf); Vastex [V-100 press](https://www.screenprintsupplies.com/products/equip/manual/vastex-v100/) and [D-100 dryer](https://www.screenprintsupplies.com/products/equip/dryers/vastex-d100/) at a dealer; [Atlas Screen Supply](https://www.atlasscreensupply.com/aluminum-frame-20-x-24-110-white-mesh.htm) for screen prices; the [Speedball DIY kit](https://www.hobbylobby.com/crafts-hobbies/fabric-paint-markers-dyes/screen-printing-sublimation/speedball-diy-screen-printing-kit/p/81212037) at a retailer.
 5. DTG printers: Epson [SureColor F1070](https://epson.com/p/SCF1070SE) and [F2270](https://epson.com/p/SCF2270SE), and the [F2270 User's Guide](https://files.support.epson.com/docid/cpd6/cpd63670/helpcontents.html) for upkeep, room conditions, pretreatment and curing; [Brother GTXpro](https://dtgprinters.brother.com/GTXPro_PPC).
 6. DTF printers: [Epson SureColor G6070](https://epson.com/p/SCG6070SE); Roland [VersaSTUDIO BY2-20](https://www.rolanddga.com/BY-20) and [TY-300i](https://www.rolanddga.com/ty300); [Mimaki TxF150-75](https://mimaki.com/product/inkjet/dtf/txf150-75/feature.html); [Procolored F13](https://www.procolored.com/products/13-single-head-dtf-printer-roll).
 7. Curing and press settings: the ink, transfer and vinyl makers' instructions listed in the [Chapter 2 references](tee-print-methods.html#references).
